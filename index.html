@@ -26,7 +26,8 @@ Last Updated on November 17, 2026 ‧₊˚
     <meta name="keywords" content="website,cherry,cherri,cherrypluck" />
     <meta name="robots" content="index, follow" />
     <meta name="language" content="English" />
-    <meta name="author" content="alanwood@gmail.com" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="author" content="noreply@vantage.rip" />
     <title>sido.hax</title>
     <link rel="icon" type="image/png" href="assets/content/images/crescent-icon.png"/>
     <script>
@@ -41,7 +42,18 @@ Last Updated on November 17, 2026 ‧₊˚
     <link rel="stylesheet" href="assets/content/stylesheets/style.css">
 </head>
 <body>
-    <div id="loading-screen">
+    <div id="theme-controls">
+        <button id="theme-toggle" type="button" aria-label="Customize button colors" aria-expanded="false" aria-controls="theme-panel" title="Customize colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.2a2.8 2.8 0 0 0 2.1-4.6c-.5-.6-.1-1.4.7-1.4H18a3 3 0 0 0 3-3c0-5-4-9-9-9Zm-5 10a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg>
+        </button>
+        <div id="theme-panel" hidden>
+            <p>Button colors</p>
+            <label>Button fill <input type="color" data-theme-color="button-fill-color" value="#101110"></label>
+            <label>Button border <input type="color" data-theme-color="square-color" value="#edf7ea"></label>
+            <label>Hover state <input type="color" data-theme-color="hover-color" value="#8ae3f3"></label>
+            <button id="theme-reset" type="button">Reset colors</button>
+        </div>
+    </div><div id="loading-screen">
         <p id="loading-text">loading ‧₊˚⋅</p>
     </div>
     <div id="splash">
@@ -243,15 +255,15 @@ Last Updated on November 17, 2026 ‧₊˚
             <div id="seek-fill"></div>
         </div>
     </div>
-    <div id="volume-hint">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-        <span>scroll to adjust the volume.</span>
-    </div>
-    <div id="now-playing">
+<div id="now-playing">
         <button id="mute-btn" title="Toggle mute" aria-label="Toggle mute">
             <svg id="icon-sound" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
             <svg id="icon-mute" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:none"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
         </button>
+        <label class="volume-control" title="Volume">
+            <span class="volume-control-label">VOL</span>
+            <input id="volume-slider" type="range" min="0" max="100" value="40" aria-label="Volume" />
+        </label>
         <span id="song-name" style="cursor:pointer"></span>
     </div>
     <canvas id="visualizer"></canvas>
@@ -296,12 +308,12 @@ Last Updated on November 17, 2026 ‧₊˚
                 <li><a href="https://youtube.com/siddhanthax" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>youtube</a></li>
                 <li><a href="https://discord.gg/GKccj4Rgrp" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"/></svg>discord</a></li>
                 <li><a href="https://solo.to/real_sido" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.544 10.456a4.368 4.368 0 0 0-6.176 0l-3.089 3.088a4.367 4.367 0 1 0 6.177 6.177L12 18.177a.75.75 0 0 1 1.061 1.06l-1.544 1.545a5.867 5.867 0 1 1-8.296-8.297l3.088-3.088a5.868 5.868 0 0 1 8.297 0a.75.75 0 0 1-1.06 1.06zm7.177-7.177a5.867 5.867 0 0 0-8.297 0L10.88 4.818a.75.75 0 0 0 1.06 1.061l1.545-1.544a4.367 4.367 0 0 1 6.177 6.176l-3.088 3.089a4.368 4.368 0 0 1-6.177 0a.75.75 0 0 0-1.06 1.06a5.868 5.868 0 0 0 8.296 0l3.089-3.088a5.867 5.867 0 0 0 0-8.297z"/></svg>solo.to</a></li>
-                <li><a href="mailto:alanwood@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5l-8-5V6l8 5l8-5v2z"/></svg>e-mail</a></li>
+                <li><a href="https://sky.shiiyu.moe/stats/IITJEE/Apple" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.2 7.2 3l4.8 2.4L16.8 3 21 5.2v13.6L16.8 21 12 18.6 7.2 21 3 18.8zm3.1 1.9v9.8l1.4.7 3-1.5V8.2L7.2 6.8zm8.4 1.1v7.9l2.4 1.2 1.4-.7V7.3l-1.4-.7zM9 9.1h6v2H9zm0 3.8h6v2H9z"/></svg>skyblock stats</a></li>
             </ul>
             <ul>
                 <li><a href="https://www.youtube.com/@RiseClient" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>rise 7</a></li>
                 <li><a href="https://mine.ly/iitjee" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box" viewBox="0 0 16 16"><path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5 8 5.961 14.154 3.5zM15 4.239l-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z"/></svg>minecraft</a></li>
-                <li><a href="https://www.last.fm/user/zs1d0" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.584 17.21l-.88-2.392s-1.43 1.594-3.573 1.594c-1.897 0-3.244-1.649-3.244-4.288c0-3.382 1.704-4.591 3.381-4.591c2.419 0 3.188 1.567 3.849 3.574l.88 2.75c.88 2.667 2.529 4.81 7.284 4.81c3.409 0 5.718-1.044 5.718-3.793c0-2.227-1.265-3.381-3.629-3.931l-1.76-.385c-1.21-.275-1.566-.77-1.566-1.594c0-.935.742-1.484 1.952-1.484c1.32 0 2.034.495 2.144 1.677l2.749-.33c-.22-2.474-1.924-3.492-4.729-3.492c-2.474 0-4.893.935-4.893 3.931c0 1.87.907 3.052 3.188 3.602l1.869.439c1.402.33 1.869.907 1.869 1.704c0 1.017-.99 1.43-2.86 1.43c-2.776 0-3.932-1.457-4.591-3.464l-.907-2.749c-1.155-3.574-2.997-4.893-6.653-4.893C2.144 5.333 0 7.89 0 12.233c0 4.18 2.144 6.434 5.993 6.434c3.106 0 4.591-1.457 4.591-1.457z"/></svg>last.fm</a></li>
+                <li><a href="#" class="copy-fluxer" id="copy-fluxer" aria-label="Copy Fluxer username real_sido#0282"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4h14v3H8v3h8v3H8v7H5z"/></svg>fluxer</a></li>
                 <li><a href="https://open.spotify.com/playlist/6vCjJSQJKlgIx9NZ56pGEB?si=xFUD5rZSR4a03hhFk5B15A" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12s12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24c-2.82-1.74-6.36-2.101-10.561-1.141c-.418.122-.779-.179-.899-.539c-.12-.421.18-.78.54-.9c4.56-1.021 8.52-.6 11.64 1.32c.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3c-3.239-1.98-8.159-2.58-11.939-1.38c-.479.12-1.02-.12-1.14-.6c-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721c-.18-.601.18-1.2.72-1.381c4.26-1.26 11.28-1.02 15.721 1.621c.539.3.719 1.02.419 1.56c-.299.421-1.02.599-1.559.3z"/></svg>spotify</a></li>
             </ul>
             <ul>
@@ -315,11 +327,72 @@ Last Updated on November 17, 2026 ‧₊˚
         <p id="spotify-song">No song playing on Spotify</p>
     </div>
 
+    <div id="copy-toast" role="status" aria-live="polite">Username copied</div>
+
     <script>
+        const themeWidget = document.getElementById('theme-controls');
+        const themeToggle = document.getElementById('theme-toggle');
+        const themePanel = document.getElementById('theme-panel');
+        const themeReset = document.getElementById('theme-reset');
+        const themeColorInputs = [...themePanel.querySelectorAll('[data-theme-color]')];
+
+        themeColorInputs.forEach((input) => {
+            const key = input.dataset.themeColor;
+            const savedColor = localStorage.getItem(`site-color-${key}`);
+            if (savedColor && /^#[0-9a-fA-F]{6}$/.test(savedColor)) {
+                input.value = savedColor;
+                if (key === 'square-color' && savedColor.toLowerCase() === '#8ae3f3') {
+                    input.value = '#edf7ea';
+                    localStorage.setItem(`site-color-${key}`, input.value);
+                }
+                if (key === 'button-fill-color' && savedColor.toLowerCase() === '#123d3f') {
+                    input.value = '#101110';
+                    localStorage.setItem(`site-color-${key}`, input.value);
+                }
+            }
+            document.documentElement.style.setProperty(`--${key}`, input.value);
+            input.addEventListener('input', () => {
+                document.documentElement.style.setProperty(`--${key}`, input.value);
+                localStorage.setItem(`site-color-${key}`, input.value);
+            });
+        });
+
+        themeToggle.addEventListener('click', () => {
+            const isOpen = themePanel.hidden;
+            themePanel.hidden = !isOpen;
+            themeToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        themeReset.addEventListener('click', () => {
+            themeColorInputs.forEach((input) => {
+                const key = input.dataset.themeColor;
+                input.value = input.defaultValue;
+                document.documentElement.style.setProperty(`--${key}`, input.value);
+                localStorage.removeItem(`site-color-${key}`);
+            });
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!themeWidget.contains(event.target)) {
+                themePanel.hidden = true;
+                themeToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                themePanel.hidden = true;
+                themeToggle.setAttribute('aria-expanded', 'false');
+                themeToggle.focus();
+            }
+        });
         const splash = document.getElementById('splash');
         const muteBtn = document.getElementById('mute-btn');
         const iconSound = document.getElementById('icon-sound');
         const iconMute = document.getElementById('icon-mute');
+        const volumeSlider = document.getElementById('volume-slider');
+        const copyFluxerButton = document.getElementById('copy-fluxer');
+        const copyToast = document.getElementById('copy-toast');
 
         splash.addEventListener('click', () => {
             bgVideo.muted = false;
@@ -333,18 +406,10 @@ Last Updated on November 17, 2026 ‧₊˚
                 splash.style.display = 'none';
                 document.querySelector('.main-content').classList.add('revealed');
                 document.getElementById('now-playing').classList.add('visible');
+                themeWidget.classList.add('visible');
                 document.getElementById('playback-bar').classList.add('visible');
-                showVolumeHint();
             }, 0);
         });
-
-        function showVolumeHint() {
-            const hint = document.getElementById('volume-hint');
-            hint.classList.add('visible');
-            setTimeout(() => {
-                hint.classList.remove('visible');
-            }, 3000);
-        }
 
         function updateMuteIcon() {
             const muted = bgVideo.muted || bgVideo.volume === 0;
@@ -357,25 +422,30 @@ Last Updated on November 17, 2026 ‧₊˚
             updateMuteIcon();
         });
 
-        document.addEventListener('wheel', (e) => {
-            if (splash.style.display !== 'none') return;
-
-            e.preventDefault();
-
-            const step = 0.05;
-            let newVolume = bgVideo.volume + (e.deltaY < 0 ? step : -step);
-            newVolume = Math.min(1, Math.max(0, newVolume));
-            bgVideo.volume = newVolume;
-
-            if (newVolume === 0) {
-                bgVideo.muted = true;
-            } else {
-                bgVideo.muted = false;
-            }
-
+        volumeSlider.addEventListener('input', () => {
+            bgVideo.volume = Number(volumeSlider.value) / 100;
+            bgVideo.muted = bgVideo.volume === 0;
             updateMuteIcon();
-        }, { passive: false });
-
+        });
+        let copyToastTimer;
+        copyFluxerButton.addEventListener('click', async (event) => {
+            event.preventDefault();
+            try {
+                await navigator.clipboard.writeText('real_sido#0282');
+            } catch (error) {
+                const temporaryInput = document.createElement('textarea');
+                temporaryInput.value = 'real_sido#0282';
+                temporaryInput.style.position = 'fixed';
+                temporaryInput.style.opacity = '0';
+                document.body.appendChild(temporaryInput);
+                temporaryInput.select();
+                document.execCommand('copy');
+                temporaryInput.remove();
+            }
+            copyToast.classList.add('show');
+            clearTimeout(copyToastTimer);
+            copyToastTimer = setTimeout(() => copyToast.classList.remove('show'), 1800);
+        });
         const seekTrack = document.getElementById('seek-track');
         const seekFill = document.getElementById('seek-fill');
         const nextTrackBtn = document.getElementById('next-track-btn');
@@ -523,7 +593,7 @@ Last Updated on November 17, 2026 ‧₊˚
                 const barWidth = (width - gap * (totalBars - 1)) / totalBars;
                 const center = totalBars / 2;
 
-                ctx.fillStyle = '#edf7ea';
+                ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--square-color').trim() || '#edf7ea';
                 for (let i = 0; i < totalBars; i++) {
                     const distFromCenter = Math.abs(i - center + 0.5);
                     const freqIndex = Math.min(binCount - 1, Math.floor((distFromCenter / center) * binCount));

@@ -939,17 +939,24 @@ nav .copy-fluxer:active {
 }
 
 #theme-panel .theme-color-row {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 42px;
     align-items: center;
-    justify-content: space-between;
     gap: 12px;
     padding: 6px 0;
     color: #edf7ea;
     font-size: 12px;
 }
 
+#theme-panel .theme-color-row > span {
+    min-width: 0;
+    white-space: nowrap;
+}
+
 #theme-panel input[type="color"] {
     width: 42px;
+    min-width: 42px;
+    justify-self: end;
     height: 28px;
     padding: 2px;
     border: 1px solid #edf7ea66;

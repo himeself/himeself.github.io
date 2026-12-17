@@ -15,23 +15,31 @@ Last Updated on November 17, 2026 ‧₊˚
 <!DOCTYPE html>
 <html>
 <head>
-    <meta content="sido.hax" property="og:title" />
+    <script>
+        // Always show the landing section after a reload or history restore.
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        window.addEventListener('pageshow', () => {
+            window.scrollTo(0, 0);
+            requestAnimationFrame(() => window.scrollTo(0, 0));
+        });
+    </script>
+    <meta content="sido.lol" property="og:title" />
     <meta content="former small hacker man" property="og:description" />
     <meta content="‧₊˚ ⋅ regretting life choices" property="og:site_name" />
     <meta content="website" property="og:type" />
     <meta content="en_US" property="og:locale" />
     <meta content="https://himeself.github.io/assets/content/images/crescent-preview.jpg" property="og:image" />
-    <meta name="title" content="sido.hax" />
+    <meta name="title" content="sido.lol" />
     <meta name="description" content="former small hacker man" />
     <meta name="keywords" content="website,cherry,cherri,cherrypluck" />
     <meta name="robots" content="index, follow" />
     <meta name="language" content="English" />
     <meta name="color-scheme" content="dark" />
     <meta name="author" content="noreply@vantage.rip" />
-    <title>sido.hax</title>
+    <title>sido.lol - home</title>
     <link rel="icon" type="image/png" href="assets/content/images/crescent-icon.png"/>
     <script>
-    const titles = ["sido.hax"];
+    const titles = ["sido.lol - home"];
 
     let i = 0;
     setInterval(() => {
@@ -48,9 +56,9 @@ Last Updated on November 17, 2026 ‧₊˚
         </button>
         <div id="theme-panel" hidden>
             <p>Button colors</p>
-            <label>Button fill <input type="color" data-theme-color="button-fill-color" value="#101110"></label>
-            <label>Button border <input type="color" data-theme-color="square-color" value="#edf7ea"></label>
-            <label>Hover state <input type="color" data-theme-color="hover-color" value="#8ae3f3"></label>
+            <div class="theme-color-row"><span>Button fill</span><input type="color" data-theme-color="button-fill-color" value="#101110" aria-label="Button fill color"></div>
+            <div class="theme-color-row"><span>Button border</span><input type="color" data-theme-color="square-color" value="#edf7ea" aria-label="Button border color"></div>
+            <div class="theme-color-row"><span>Hover state</span><input type="color" data-theme-color="hover-color" value="#8ae3f3" aria-label="Hover state color"></div>
             <button id="theme-reset" type="button">Reset colors</button>
         </div>
     </div><div id="loading-screen">
@@ -63,6 +71,7 @@ Last Updated on November 17, 2026 ‧₊˚
     </div>
     <video id="bg-video" loop muted playsinline></video>
     <img id="bg-image" alt="" aria-hidden="true">
+    <div id="blogs-background" aria-hidden="true"></div>
     <script>
         const videos = [
     { src: 'assets/content/media/user-songs/kiss-me.mp4', title: 'Sixpence None the Richer - Kiss Me', url: 'https://www.youtube.com/watch?v=Jnq9wPDoDKg' },
@@ -268,6 +277,8 @@ Last Updated on November 17, 2026 ‧₊˚
     </div>
     <canvas id="visualizer"></canvas>
 
+    <div class="page-content">
+    <div class="hero-content" id="home">
     <div class="main-content">
         <div class="profile">
             <p id="motd" class="cherryrgb">...</p>
@@ -326,7 +337,42 @@ Last Updated on November 17, 2026 ‧₊˚
         <p id="description">...</p>
         <p id="spotify-song">No song playing on Spotify</p>
     </div>
+    </div>
 
+    
+
+    <section class="blogs-section" id="blogs" aria-labelledby="blogs-heading">
+        <h2 id="blogs-heading">Blogs</h2>
+        <div class="blogs-grid">
+            <article class="blog-card">
+                <a class="blog-card-image-link" href="article/2025-01-03_PLACEHOLDER.html" aria-label="Open Sigma 4.11 hacker client">
+                    <img class="blog-card-image sigma-blog-image" src="assets/content/images/sigma-411-blog.png" alt="" loading="eager" decoding="async">
+                </a>
+                <div class="blog-card-content">
+                    <p class="blog-card-date"><span class="blog-card-spark" aria-hidden="true">✳</span> May 18, 2019 <span class="blog-card-category">/ BLOG</span></p>
+                    <h3>Sigma 4.11 hacker client</h3>
+                    <p>sigma client 4.11 hacker client</p>
+                    <a class="blog-open-button" href="article/2025-01-03_PLACEHOLDER.html">Open blog <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+        </div>
+        <blockquote class="blogs-quote">
+            “Reality is so cruel that I’m sure lies are a form of kindness.”
+            <footer>— Hikigaya Hachiman</footer>
+        </blockquote>
+    </section>
+    <footer class="site-footer">
+        <div class="site-footer-top">
+            <nav class="site-footer-nav" aria-label="Footer">
+                <a class="footer-quiet-link" href="#home">Home</a>
+                <a class="footer-quiet-link" href="https://downloadmoreram.com/" target="_blank" rel="noopener noreferrer">Download RAM</a>
+                <a class="footer-quiet-link" href="https://imgur.com/gallery/aKaOqIh" target="_blank" rel="noopener noreferrer">Download VRAM</a>
+                <a class="footer-quiet-link" href="contact.html">Contact Us</a>
+            </nav>
+            <span class="site-footer-credit">© real_sido</span>
+        </div>
+    </footer>
+    </div>
     <div id="copy-toast" role="status" aria-live="polite">Username copied</div>
 
     <script>
@@ -386,17 +432,64 @@ Last Updated on November 17, 2026 ‧₊˚
                 themeToggle.focus();
             }
         });
+        const blogsSection = document.querySelector('.blogs-section');
+        if ('IntersectionObserver' in window) {
+            const blogsObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.18 });
+            blogsObserver.observe(blogsSection);
+        } else {
+            blogsSection.classList.add('is-visible');
+        }
+        const footerSection = document.querySelector('.site-footer');
+        if (footerSection && 'IntersectionObserver' in window) {
+            const footerObserver = new IntersectionObserver((entries) => {
+                document.body.classList.toggle('footer-visible', entries.some((entry) => entry.isIntersecting));
+            }, { threshold: 0.01 });
+            footerObserver.observe(footerSection);
+        } else if (footerSection) {
+            const updateFooterState = () => {
+                const bounds = footerSection.getBoundingClientRect();
+                document.body.classList.toggle('footer-visible', bounds.top < window.innerHeight && bounds.bottom > 0);
+            };
+            window.addEventListener('scroll', updateFooterState, { passive: true });
+            window.addEventListener('resize', updateFooterState);
+            updateFooterState();
+        }
         const splash = document.getElementById('splash');
         const muteBtn = document.getElementById('mute-btn');
         const iconSound = document.getElementById('icon-sound');
         const iconMute = document.getElementById('icon-mute');
         const volumeSlider = document.getElementById('volume-slider');
+        const savedMutePreference = localStorage.getItem('site-muted');
+        let userPrefersMuted = savedMutePreference === null ? false : savedMutePreference === 'true';
+        let preferredVolume = Number(volumeSlider.value) / 100;
+        let scrollVolumeFactor = 1;
+        let manualVolumeOverride = false;
+        let scrollFadeFrame = 0;
+        let scrollAudioGain = null;
+        let scrollAudioContext = null;
+
+        function applyEffectiveVolume() {
+            const effectiveVolume = preferredVolume * (manualVolumeOverride ? 1 : scrollVolumeFactor);
+            // The media element is routed through Web Audio, so apply the fade in its gain stage.
+            bgVideo.volume = 1;
+            if (scrollAudioGain && scrollAudioContext) {
+                scrollAudioGain.gain.setTargetAtTime(effectiveVolume, scrollAudioContext.currentTime, 0.06);
+            }
+        }
         const copyFluxerButton = document.getElementById('copy-fluxer');
         const copyToast = document.getElementById('copy-toast');
 
         splash.addEventListener('click', () => {
-            bgVideo.muted = false;
-            bgVideo.volume = 0.4;
+            bgVideo.muted = userPrefersMuted;
+            preferredVolume = Number(volumeSlider.value) / 100;
+            applyEffectiveVolume();
+            updateMuteIcon();
             bgVideo.play();
             setupVisualizer();
             bgVideo.addEventListener('timeupdate', applyAccentColor, { once: true });
@@ -412,21 +505,59 @@ Last Updated on November 17, 2026 ‧₊˚
         });
 
         function updateMuteIcon() {
-            const muted = bgVideo.muted || bgVideo.volume === 0;
+            const muted = bgVideo.muted || preferredVolume * (manualVolumeOverride ? 1 : scrollVolumeFactor) <= 0.001;
             iconSound.style.display = muted ? 'none' : 'block';
             iconMute.style.display  = muted ? 'block' : 'none';
         }
 
         muteBtn.addEventListener('click', () => {
-            bgVideo.muted = !bgVideo.muted;
+            const currentlySilent = bgVideo.muted || preferredVolume * (manualVolumeOverride ? 1 : scrollVolumeFactor) <= 0.001;
+            userPrefersMuted = !currentlySilent;
+            if (!userPrefersMuted && preferredVolume === 0) {
+                preferredVolume = 0.4;
+                volumeSlider.value = '40';
+            }
+            if (!userPrefersMuted) manualVolumeOverride = true;
+            bgVideo.muted = userPrefersMuted;
+            localStorage.setItem('site-muted', String(userPrefersMuted));
+            applyEffectiveVolume();
             updateMuteIcon();
         });
 
         volumeSlider.addEventListener('input', () => {
-            bgVideo.volume = Number(volumeSlider.value) / 100;
-            bgVideo.muted = bgVideo.volume === 0;
+            preferredVolume = Number(volumeSlider.value) / 100;
+            if (preferredVolume === 0) {
+                userPrefersMuted = true;
+                localStorage.setItem('site-muted', 'true');
+                bgVideo.muted = true;
+            } else {
+                userPrefersMuted = false;
+                manualVolumeOverride = true;
+                localStorage.setItem('site-muted', 'false');
+                bgVideo.muted = false;
+            }
+            applyEffectiveVolume();
             updateMuteIcon();
         });
+
+        function updateScrollFade() {
+            scrollFadeFrame = 0;
+            const sectionTop = blogsSection.getBoundingClientRect().top;
+            const fadeStart = window.innerHeight * 0.98;
+            const fadeEnd = window.innerHeight * 0.55;
+            scrollVolumeFactor = Math.min(1, Math.max(0, (sectionTop - fadeEnd) / (fadeStart - fadeEnd)));
+            if (scrollVolumeFactor >= 1) manualVolumeOverride = false;
+            document.documentElement.style.setProperty('--blogs-background-progress', String(1 - scrollVolumeFactor));
+            applyEffectiveVolume();
+            updateMuteIcon();
+        }
+
+        function scheduleScrollFade() {
+            if (!scrollFadeFrame) scrollFadeFrame = requestAnimationFrame(updateScrollFade);
+        }
+        window.addEventListener('scroll', scheduleScrollFade, { passive: true });
+        window.addEventListener('resize', scheduleScrollFade);
+        updateScrollFade();
         let copyToastTimer;
         copyFluxerButton.addEventListener('click', async (event) => {
             event.preventDefault();
@@ -560,13 +691,17 @@ Last Updated on November 17, 2026 ‧₊˚
 
             const AudioContextClass = window.AudioContext || window.webkitAudioContext;
             const audioCtx = new AudioContextClass();
+            scrollAudioContext = audioCtx;
             const source = audioCtx.createMediaElementSource(bgVideo);
             const analyser = audioCtx.createAnalyser();
+            scrollAudioGain = audioCtx.createGain();
             analyser.fftSize = 128;
             analyser.smoothingTimeConstant = 0.85;
 
             source.connect(analyser);
-            analyser.connect(audioCtx.destination);
+            analyser.connect(scrollAudioGain);
+            scrollAudioGain.connect(audioCtx.destination);
+            applyEffectiveVolume();
 
             const dataArray = new Uint8Array(analyser.frequencyBinCount);
 

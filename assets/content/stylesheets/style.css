@@ -395,7 +395,7 @@ a svg {
 }
 
 #visualizer.visible {
-    opacity: 1;
+    opacity: calc(1 - var(--blogs-background-progress, 0));
 }
 
 #now-playing {
@@ -526,6 +526,18 @@ nav a:focus-visible {
     img {
         width: 100%;
         max-width: 100%;
+    }
+}
+
+/* Match the main site's smooth return to the top when leaving Blogs. */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }
 .volume-control {
@@ -779,6 +791,96 @@ nav .copy-fluxer:active {
     transform: scale(0.97);
 }
 
+.site-footer {
+    position: relative;
+    z-index: 10;
+    isolation: isolate;
+    width: 100%;
+    margin: 7px auto 0;
+    padding: 4px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.site-footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 3px 20px;
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    border-top: 1px solid #262a30;
+    background: #0b0d12ed;
+}
+
+.site-footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 22px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    opacity: 1;
+}
+
+.site-footer-nav a,
+.site-footer-credit {
+    color: #a8adb7;
+    font-size: 14px;
+}
+
+.site-footer-nav a {
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    transition: color 0.2s ease;
+}
+
+.site-footer-nav a:hover,
+.site-footer-nav a:focus-visible {
+    color: var(--hover-color, #8ae3f3);
+}
+
+.site-footer-nav .footer-quiet-link:hover,
+.site-footer-nav .footer-quiet-link:focus,
+.site-footer-nav .footer-quiet-link:active {
+    border-color: transparent;
+    background: transparent;
+    color: #a8adb7;
+    transform: none;
+}
+
+.site-footer-nav .footer-quiet-link:focus-visible {
+    outline: 1px solid #a8adb7;
+    outline-offset: 3px;
+}
+
+.site-footer-credit {
+    white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+    .site-footer-nav { gap: 10px 18px; }
+    .site-footer-nav a, .site-footer-credit { font-size: 13px; }
+}
+
 #theme-controls {
     position: fixed;
     top: 16px;
@@ -836,7 +938,7 @@ nav .copy-fluxer:active {
     color: #edf7ea;
 }
 
-#theme-panel label {
+#theme-panel .theme-color-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -931,3 +1033,518 @@ nav .copy-fluxer:active {
     visibility: visible;
     transform: translateY(0);
 }
+
+/* Scroll-down blog cards. */
+.page-content {
+    width: min(100%, 1120px);
+    margin: auto;
+    flex: 0 0 auto;
+}
+
+.main-content {
+    width: min(100%, 630px);
+    margin: 0 auto;
+}
+
+.blogs-section {
+    width: 100%;
+    margin: 220px auto 56px;
+    padding: 0 0 10px;
+    text-align: center;
+}
+
+.blogs-section h2 {
+    margin: 0 0 28px;
+    color: var(--square-color, #edf7ea);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.15;
+    text-align: center;
+}
+
+.blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 370px));
+    justify-content: center;
+    gap: 24px;
+}
+
+.blogs-quote {
+    margin: 34px auto 0;
+    color: #a8adb7;
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+}
+
+.blogs-quote footer {
+    margin-top: 8px;
+    font-size: 0.9em;
+    font-style: normal;
+}
+
+.blog-card {
+    overflow: hidden;
+    border: 1px solid var(--square-color, #edf7ea);
+    border-radius: 16px;
+    background: #101318ee;
+    text-align: left;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 36px #0008;
+}
+
+.blog-card-image-link {
+    display: block;
+    overflow: hidden;
+}
+
+.blog-card-image-link:hover {
+    transform: none;
+}
+
+.blog-card-image {
+    display: block;
+    width: 100%;
+    height: 190px;
+    margin: 0;
+    border: 0;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.blog-card-image-link:hover .blog-card-image {
+    transform: scale(1.04);
+}
+
+.blog-card-content {
+    padding: 20px;
+}
+
+.blog-card-date {
+    margin: 0 0 8px;
+    color: #a8adb7;
+    font-size: 12px;
+}
+
+.blog-card-content h3 {
+    margin: 0 0 10px;
+    color: var(--square-color, #edf7ea);
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.blog-card-content > p:not(.blog-card-date) {
+    margin: 0 0 18px;
+    color: #d1d4dc;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.blog-open-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    margin: 0 auto;
+    min-height: 40px;
+    padding: 8px 16px;
+    border: 1px solid var(--square-color, #edf7ea);
+    border-radius: 8px;
+    background: var(--button-fill-color, #101110);
+    color: var(--square-color, #edf7ea);
+    font-weight: 700;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.blog-open-button:hover,
+.blog-open-button:focus-visible {
+    background: var(--hover-color, #8ae3f3);
+    color: #080808;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+    .blogs-section {
+        margin-top: 140px;
+    }
+
+    .blogs-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Keep the pre-blog landing screen centered and full-height. */
+.page-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-content {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.blogs-section {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.65s ease, transform 0.65s ease;
+    pointer-events: none;
+}
+
+.blogs-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .blogs-section {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* Blend the moving hero backdrop into a calm charcoal background as Blogs arrives. */
+#blogs-background {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    background:
+        radial-gradient(ellipse at 50% 48%, rgba(73, 211, 222, 0.2) 0%, rgba(29, 111, 122, 0.14) 34%, rgba(7, 15, 18, 0.96) 100%),
+        #070d10;
+    opacity: var(--blogs-background-progress, 0);
+    pointer-events: none;
+    transition: opacity 0.28s ease;
+}
+
+.blogs-section {
+    position: relative;
+    z-index: 10;
+}
+
+/* Compact bottom-left now-playing pill, matching the supplied reference. */
+#now-playing {
+    top: auto;
+    right: auto;
+    bottom: 16px;
+    left: 20px;
+    display: none;
+    align-items: center;
+    gap: 8px;
+    width: max-content;
+    max-width: calc(100vw - 40px);
+    padding: 6px 11px 6px 9px;
+    border: 1px solid #edf7ea2b;
+    border-radius: 999px;
+    background: rgba(7, 10, 8, 0.84);
+    box-shadow: 0 3px 16px rgba(0, 0, 0, 0.25);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+#now-playing.visible {
+    display: flex;
+}
+
+#mute-btn {
+    flex: 0 0 auto;
+}
+
+#song-name {
+    max-width: min(32vw, 270px);
+    color: #c5cec8;
+    text-shadow: none;
+}
+
+@media (max-width: 520px) {
+    #now-playing {
+        bottom: 12px;
+        left: 12px;
+        padding: 5px 9px;
+    }
+
+    #song-name {
+        max-width: 58vw;
+    }
+}
+
+/* Keep the footer strip flush with the actual bottom edge of the page. */
+body {
+    padding-bottom: 0;
+}
+
+.site-footer {
+    margin-top: 0;
+    padding: 2px 0 0;
+    gap: 0;
+}
+
+.site-footer-top {
+    width: 100%;
+    min-height: 22px;
+    gap: 0 18px;
+}
+
+.site-footer-nav {
+    align-items: center;
+    gap: 0 20px;
+}
+
+.site-footer::before {
+    bottom: -1px;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding-bottom: 0;
+    }
+
+    .site-footer-top {
+        min-height: 24px;
+        gap: 2px 12px;
+    }
+
+    .site-footer-nav {
+        gap: 0 12px;
+    }
+}
+
+/* Keep the pill left of the footer row and lift it above the row at page end. */
+#now-playing {
+    left: 10px;
+    transition: opacity 0.4s ease, bottom 0.24s ease;
+}
+
+body.footer-visible #now-playing {
+    bottom: 34px;
+}
+
+@media (max-width: 520px) {
+    #now-playing {
+        left: 8px;
+    }
+
+    body.footer-visible #now-playing {
+        bottom: 34px;
+    }
+}
+
+/* A faint turquoise haze in the upper landing area, softly blurred into the dark background. */
+body::before {
+    content: "";
+    position: fixed;
+    z-index: 1;
+    top: -18vh;
+    left: 50%;
+    width: min(100vw, 1180px);
+    height: 72vh;
+    transform: translateX(-50%);
+    pointer-events: none;
+    background: radial-gradient(ellipse at 50% 62%, rgba(73, 211, 222, 0.19) 0%, rgba(29, 111, 122, 0.08) 42%, transparent 74%);
+    filter: blur(48px);
+}
+
+/* Curve the ASCII frame and link panel as one continuous card. */
+.main-content .image-container {
+    border-radius: 14px 14px 0 0;
+}
+
+.main-content nav {
+    border-radius: 0 0 16px 16px;
+}
+
+.main-content nav a {
+    border-radius: 12px;
+}
+
+/* Reveal the ASCII art frame and its social-link panel as one unit. */
+.main-content.revealed .image-container,
+.main-content.revealed nav {
+    animation: fadeIn 0.8s ease 0.5s forwards;
+}
+
+.main-content.revealed nav ul:nth-child(1),
+.main-content.revealed nav ul:nth-child(2),
+.main-content.revealed nav ul:nth-child(3) {
+    animation: fadeIn 0.8s ease 0.5s forwards;
+}
+
+
+/* Give the clock/date row the breathing room shown in the reference. */
+.clock-box {
+    margin-bottom: 10px;
+}
+
+
+
+#datebox {
+    margin-right: 10px;
+}
+
+
+#clockbox {
+    margin-left: 10px;
+}
+
+
+/* Match the brighter, roomier button panel reference and keep turquoise hover. */
+.main-content nav {
+    gap: 9px;
+    padding: 15px;
+    border-radius: 0 0 18px 18px;
+    background: rgba(5, 8, 7, 0.82);
+}
+
+.main-content nav ul {
+    gap: 8px;
+}
+
+.main-content nav a {
+    min-height: 48px;
+    padding: 10px 9px;
+    border: 1px solid var(--square-color, #edf7ea);
+    border-radius: 14px;
+    background: var(--button-fill-color, #101110);
+    color: var(--square-color, #edf7ea);
+    font-size: 15px;
+    letter-spacing: 0.015em;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035);
+}
+
+.main-content nav a:hover,
+.main-content nav a:focus-visible {
+    border-color: var(--square-color, #edf7ea);
+    background: var(--hover-color, #8ae3f3);
+    color: #080808;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.28);
+}
+
+@media (max-width: 640px) {
+    .main-content nav {
+        gap: 7px;
+        padding: 11px;
+    }
+
+    .main-content nav a {
+        min-height: 44px;
+        border-radius: 12px;
+        font-size: 14px;
+    }
+}
+
+
+/* Center the vertical volume popup over the speaker icon. */
+#now-playing .volume-control {
+    left: -1px;
+}
+
+
+/* Keep the volume popup hoverable while moving from the pill onto the slider. */
+#now-playing .volume-control {
+    bottom: calc(100% + 2px);
+}
+
+#now-playing .volume-control::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: -2px;
+    right: -2px;
+    height: 10px;
+    background: transparent;
+}
+
+
+/* Blogs: give the open control a soft icy-blue glow on hover and press. */
+#blogs .blog-open-button {
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#blogs .blog-open-button:hover,
+#blogs .blog-open-button:focus-visible {
+    background: #b8efff;
+    border-color: #e2faff;
+    color: #071013;
+    box-shadow: 0 0 0 3px rgba(184, 239, 255, 0.12), 0 0 22px rgba(136, 220, 255, 0.48);
+}
+
+#blogs .blog-open-button:active {
+    background: #d8f7ff;
+    box-shadow: 0 0 26px rgba(136, 220, 255, 0.62);
+    transform: translateY(0);
+}
+/* Blogs atmosphere: retain the small, centered card. */
+#blogs-background {
+    background: radial-gradient(
+        ellipse at center,
+        #123036 0%,
+        #0d2025 35%,
+        #091315 75%,
+        #080f11 100%
+    );
+}
+.blogs-section {
+    width: min(100%, 1000px);
+    margin: 170px auto 84px;
+    padding: 0 24px 18px;
+    isolation: isolate;
+}
+.blogs-intro { margin: 0 auto 34px; }
+.blogs-kicker { display: block; margin-bottom: 16px; color: #7cbbb9; font-size: 11px; font-weight: 700; letter-spacing: .23em; }
+.blogs-kicker span { margin: 0 9px; color: #a9ece5; }
+.blogs-section .blogs-intro h2 { margin: 0; color: #f1f8f3; font-size: clamp(52px, 8vw, 82px); line-height: 1; letter-spacing: -.07em; text-shadow: 0 5px 35px #0008; }
+.blogs-heading-dot { color: #8de1da; }
+.blogs-subtitle { margin: 16px auto 0; color: #adc3c1; font-size: 15px; line-height: 1.5; }
+.blogs-grid { grid-template-columns: minmax(0, 400px); }
+.blog-card {
+    position: relative;
+    border: 1px solid rgba(176, 225, 222, .52);
+    border-radius: 24px;
+    background: rgba(9, 19, 23, .82);
+    box-shadow: 0 24px 70px #0008, 0 0 0 1px #83d4d00e inset;
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.blog-card:hover { transform: translateY(-6px); border-color: #a4e9e2; box-shadow: 0 34px 80px #0009, 0 0 38px #5bc7d22c; }
+.blog-card-image-link { position: relative; }
+.blog-card-image-link::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 65%, rgba(9, 19, 23, .46)); pointer-events: none; }
+.blog-card-image { height: 210px; filter: saturate(1.08); }
+.blog-card-content { padding: 25px 27px 27px; }
+.blog-card-date { display: flex; align-items: center; gap: 7px; margin-bottom: 13px; color: #9db9ba; font-size: 11px; }
+.blog-card-spark { color: #8de1da; font-size: 15px; line-height: 0; }
+.blog-card-category { margin-left: auto; color: #7da4a5; font-size: 10px; letter-spacing: .08em; }
+.blog-card-content h3 { color: #eff8f3; font-size: 24px; letter-spacing: -.035em; }
+.blog-card-content > p:not(.blog-card-date) { margin-bottom: 25px; color: #c0ccce; line-height: 1.7; }
+.blog-open-button { gap: 14px; margin: 0; padding-inline: 19px; border-color: #a5d8d5; border-radius: 10px; background: #102b2f; color: #e6f6f0; font-size: 13px; }
+.blog-open-button span { color: #9de7df; font-size: 18px; line-height: .6; }
+.blogs-quote { max-width: 580px; margin-top: 46px; color: #b3c6c7; font-size: 16px; line-height: 1.65; }
+.blogs-quote::before { content: "✦"; display: block; margin-bottom: 13px; color: #81d4cb; font-size: 16px; font-style: normal; }
+.blogs-quote footer { color: #7fa4a4; font-size: 12px; letter-spacing: .04em; }
+@media (max-width: 640px) {
+    .blogs-section { margin-top: 125px; margin-bottom: 65px; padding-inline: 15px; }
+    .blogs-intro { margin-bottom: 28px; }
+    .blogs-kicker { font-size: 9px; letter-spacing: .16em; }
+    .blogs-subtitle { font-size: 13px; }
+    .blog-card-image { height: 190px; }
+    .blog-card-content { padding: 22px; }
+    .blog-card-content h3 { font-size: 21px; }
+    .blogs-quote { font-size: 14px; margin-top: 35px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .blog-card, .blog-card-image { transition: none; }
+}
+
+#blogs .blog-open-button { margin-inline: auto; }
+#blogs > h2 { margin-bottom: 28px; }
+
+#blogs .sigma-blog-image { object-fit: contain; background: #0b1731; }

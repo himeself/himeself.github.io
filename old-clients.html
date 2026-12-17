@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An archive of old Minecraft clients.">
+    <title>sido.lol - old clients</title>
+    <link rel="icon" type="image/png" href="assets/content/images/crescent-icon.png">
+    <link rel="stylesheet" href="assets/content/stylesheets/style.css?v=20261217-15">
+    <script src="clients.js?v=20261217-23" defer></script>
+</head>
+<body class="archive-page">
+    <div id="blogs-background" aria-hidden="true"></div>
+    <main class="archive-page-content">
+        <a class="archive-back" href="index.html#clients">← Back to home</a>
+        <section class="clients-section" id="archive-clients" aria-labelledby="clients-heading">
+        <div class="clients-heading-row">
+            <div>
+                <p class="clients-eyebrow">THE ARCHIVE / MINECRAFT</p>
+                <h2 id="clients-heading">Old clients<span aria-hidden="true"> ✳</span></h2>
+                <p class="clients-intro">A little home for the clients I used over the years.</p>
+            </div>
+            <span id="client-count" class="clients-count" aria-live="polite">0 clients</span>
+        </div>
+        <label class="client-search-label" for="client-search">Search the archive</label>
+        <div class="client-search-wrap">
+            <span aria-hidden="true">⌕</span>
+            <input id="client-search" type="search" placeholder="Search clients, versions, or notes..." autocomplete="off">
+        </div>
+        <div id="client-filters" class="client-filters" role="group" aria-label="Filter clients by category"></div>
+        <div id="client-grid" class="client-grid"></div>
+        <p id="client-empty" class="client-empty" role="status"></p>
+        </section>
+
+    </main>
+    <dialog id="client-instructions-dialog" class="client-instructions-dialog" aria-labelledby="client-instructions-title">
+        <h2 id="client-instructions-title"></h2>
+        <p id="client-instructions-text"></p>
+        <a id="client-instructions-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Download Java 8 (Temurin JRE) ↗</a>
+        <form method="dialog"><button type="submit">Close</button></form>
+    </dialog>
+</body>
+</html>

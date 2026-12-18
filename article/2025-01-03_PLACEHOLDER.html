@@ -7,14 +7,14 @@
   <meta name="description" content="A blog post from sido.lol.">
   <title>sido.lol- sigma 4.11 omikron</title>
   <link rel="icon" type="image/png" href="../assets/content/images/crescent-icon.png">
-  <link rel="stylesheet" href="../assets/content/stylesheets/article.css">
+  <link rel="stylesheet" href="../assets/content/stylesheets/article.css?v=71277da033">
 </head>
 <body>
   <header class="article-topbar">
     <a class="article-brand" href="../" aria-label="sido.lol home">
       <span class="brand-moon" aria-hidden="true">☾</span><span>sido.lol</span>
     </a>
-    <nav class="article-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../contact.html">Contact</a></nav>
+    <nav class="article-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../contact.html">Contact</a><a class="secret-contact" href="../secret-contact.html">Secret Contact</a></nav>
   </header>
 
   <main class="article-shell">
@@ -40,45 +40,5 @@
   </main>
 
   <footer class="site-signoff"><span>© real_sido</span><span>SIDO.LOL <i>·</i> BLOG</span></footer>
-
-  <script>
-    (() => {
-      const button = document.getElementById('copyButton');
-      const text = document.getElementById('copyText');
-      const label = button.querySelector('.copy-button-label');
-      let resetTimer;
-
-      async function copySnippet() {
-        const value = text.innerText.trim();
-        try {
-          if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(value);
-          } else {
-            const selection = window.getSelection();
-            const range = document.createRange();
-            range.selectNodeContents(text);
-            selection.removeAllRanges();
-            selection.addRange(range);
-            const copied = document.execCommand('copy');
-            selection.removeAllRanges();
-            if (!copied) throw new Error('Copy command was unavailable');
-          }
-          label.textContent = 'Copied!';
-          button.classList.add('copied');
-          window.clearTimeout(resetTimer);
-          resetTimer = window.setTimeout(() => {
-            label.textContent = 'Copy text';
-            button.classList.remove('copied');
-          }, 1600);
-        } catch (error) {
-          label.textContent = 'Select & copy';
-          window.clearTimeout(resetTimer);
-          resetTimer = window.setTimeout(() => { label.textContent = 'Copy text'; }, 1800);
-        }
-      }
-
-      button.addEventListener('click', copySnippet);
-    })();
-  </script>
 </body>
 </html>

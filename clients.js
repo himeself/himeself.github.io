@@ -119,6 +119,15 @@ const archivedClients = [
             card.classList.add('client-card-featured');
         }
         const visual = element('div', 'client-card-visual');
+        const visualThemes = {
+            'Moon X': 'moon-x',
+            'Moon 3': 'moon-3',
+            Fan: 'fan',
+            Astolfo: 'astolfo',
+            Exhibition: 'exhibition',
+            Tenacity: 'tenacity'
+        };
+        if (visualThemes[client.name]) card.classList.add(`client-card-${visualThemes[client.name]}`);
         const imageUrl = safeUrl(client.image);
         if (imageUrl) {
             const image = element('img', 'client-card-image');

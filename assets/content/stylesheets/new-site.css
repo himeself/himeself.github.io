@@ -152,3 +152,72 @@ body::before{background:radial-gradient(ellipse at 50% 10%,#33868026,transparent
 .journal-quote{max-width:566px}
 .journal-quote p{font-size:clamp(15.58px,2.05vw,22.14px)}
 .journal-quote cite{margin-top:13px;font-size:11.48px}
+
+/* Config and script library */
+.feature-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.feature-configs{background:#112427}
+.feature-configs .feature-icon{color:#76d9d4;text-shadow:6px 6px 0 #1c5b5b}
+.configs-page .page-hero{max-width:790px}
+.configs-section{margin-top:58px}
+.config-client-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.config-client-card{position:relative;display:flex;align-items:center;gap:14px;min-height:104px;padding:16px;background:#102123;border:1px solid #34585a;border-radius:15px;transition:transform .2s,border-color .2s,background .2s}
+.config-client-card:hover,.config-client-card:focus-visible,.config-client-card.is-selected{border-color:#76d9d4;background:#153033;transform:translateY(-2px)}
+.config-client-card:focus-visible{outline:2px solid #76d9d4;outline-offset:3px}
+.config-client-visual{display:grid;place-items:center;flex:none;width:68px;height:68px;border-radius:10px;background:radial-gradient(circle,#244345,#0b181b);overflow:hidden}
+.config-client-visual img{display:block;max-width:86%;max-height:58px;object-fit:contain}
+.config-client-letter{font:700 38px/1 var(--display);color:#76d9d4}
+.config-client-card strong{font:600 18px/1.2 var(--display);letter-spacing:-.03em}
+.config-client-arrow{position:absolute;right:13px;top:11px;color:#76d9d4;font-size:14px}
+.config-detail{margin:58px 0 10px;padding:36px;background:#101f21;border:1px solid #3b6466;border-radius:18px;scroll-margin-top:25px}
+.config-detail:focus{outline:none}
+.config-detail h2{font:600 clamp(30px,4vw,46px)/1.1 var(--display);letter-spacing:-.05em;margin:10px 0 14px}
+.config-detail p{color:#adc7c5;line-height:1.6}
+.config-detail .eyebrow{color:#76d9d4}
+.config-detail-intro{margin-bottom:30px}
+.config-empty{margin:27px 0 20px;padding:35px;border:1px dashed #4b6e70;border-radius:12px;text-align:center;background:#112527}
+.config-empty-icon{display:block;color:#76d9d4;font-size:44px;line-height:1}
+.config-empty h3{font:600 23px var(--display);margin:12px 0 6px}
+.config-empty p{max-width:450px;margin:0 auto;font-size:13px}
+.config-server{margin:28px 0}
+.config-server h3{font:600 23px var(--display);margin:0 0 13px}
+.config-download-list{display:grid;gap:10px}
+.config-download-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 20px;background:#172b2e;border:1px solid #35575a;border-radius:12px}
+.config-download-row strong{display:block;font:600 16px var(--display)}
+.config-file-type{display:block;color:#76d9d4;font:12px 'Pixel Operator',monospace;letter-spacing:.08em;margin-bottom:5px}
+.config-download-row .button{white-space:nowrap}
+.config-back{display:inline-block;margin-top:18px}
+.client-configs{color:#76d9d4}
+@media(max-width:1100px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.config-client-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.config-client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.feature-grid,.config-client-grid{grid-template-columns:1fr}.config-client-card{min-height:88px}.config-detail{padding:24px;margin-top:40px}.config-download-row{align-items:flex-start;flex-direction:column}.config-download-row .button{width:100%;text-align:center}}
+
+/* Give every direction card the same dark turquoise surface. */
+.feature-grid .feature-card{background:#102123}
+.feature-grid .feature-card:hover{background:#14282b}
+
+/* Fill the thumbnails for the original banner logos and Rise 7 artwork. */
+.config-client-card-featured .config-client-visual{width:84px;background:#000}
+.config-client-card-featured .config-client-visual img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain}
+.config-client-card-rise .config-client-visual{background:transparent}
+.config-client-card-rise .config-client-visual img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+
+/* Breathing room beneath the shorter homepage title. */
+.hero-actions{margin-top:24px}
+
+/* Discord and VALORANT use the same live activity feed. */
+.presence-stack{width:min(100%,430px);display:grid;gap:12px;margin-top:28px}
+.presence-stack .presence-card{width:100%;margin-top:0}
+.valorant-card{border-color:#76545d;background:linear-gradient(135deg,#211b21ee,#0b191bee)}
+.valorant-card .presence-kicker{color:#ff8895}
+.valorant-card[data-status="playing"] .presence-dot{background:#ff6b7b;box-shadow:0 0 0 3px #ff6b7b33,0 0 12px #ff6b7b}
+.valorant-card[data-status="playing"] .presence-state{color:#ffa2ac}
+@media(max-width:650px){.presence-stack{margin-top:25px}}
+
+.valorant-rank{display:flex;align-items:center;gap:8px;margin:4px 0 0;color:#c0d3d2;font:13px/1.4 'Ubuntu Mono',monospace}
+.valorant-rank img{display:block;width:24px;height:24px;object-fit:contain;flex:none}
+
+/* Keep the new ⏾ mark balanced with the wordmark. */
+.brand{font-size:19px;gap:7px}
+.brand-mark{font-size:18px;width:17px;height:18px;line-height:1}
+
+/* Cache revision: theme rollout 2 */

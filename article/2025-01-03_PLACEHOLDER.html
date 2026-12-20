@@ -4,32 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071013">
-  <meta name="description" content="A blog post from sido.lol.">
-  <title>sido.lol- sigma 4.11 omikron</title>
+  <meta name="description" content="How the Sigma Client changed this community, from Sigma 4.11 to Jello Client.">
+  <title>How the Sigma Client Changed This Community — sido.lol</title>
   <link rel="icon" type="image/png" href="../assets/content/images/crescent-icon.png">
-  <link rel="stylesheet" href="../assets/content/stylesheets/article.css">
+  <script src="../assets/content/scripts/theme-init.js?v=a53172f451"></script>
+  <link rel="stylesheet" href="../assets/content/stylesheets/article.css?v=ba6ea113b5">
+  <link rel="stylesheet" href="../assets/content/stylesheets/themes.css?v=d9c85a789e">
+  <script src="../assets/content/scripts/new-site.js?v=614e3f9032" defer></script>
 </head>
-<body>
+<body class="article-page-body">
   <header class="article-topbar">
     <a class="article-brand" href="../" aria-label="sido.lol home">
-      <span class="brand-moon" aria-hidden="true">☾</span><span>sido.lol</span>
+      <span class="brand-moon" aria-hidden="true">⏾</span><span>sido.lol</span>
     </a>
-    <nav class="article-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../contact.html">Contact</a></nav>
+    <div class="theme-control"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Choose color theme" aria-expanded="false">✧ <span>COLOR</span></button></div>
+    <nav class="article-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../contact.html">Contact</a><a class="secret-contact" href="../secret-contact.html">Secret Contact</a></nav>
   </header>
 
   <main class="article-shell">
     <article class="blog-post">
-      <div class="article-cover" role="img" aria-label="Crescent moon artwork"></div>
+      <div class="article-cover" role="img" aria-label="Jello client menu against a teal sky"></div>
 
       <header class="article-heading">
         <p class="article-meta"><time datetime="2019-05-18">MAY 18, 2019</time></p>
-        <h1>Sigma 4.11 hacker client</h1>
-        <p class="article-deck">sigma client 4.11 hacker client</p>
+        <h1>How the Sigma Client Changed This Community</h1>
+        <p class="article-deck">jello client</p>
         <p class="article-author">By <span>Sid</span></p>
       </header>
 
       <div class="article-content">
-        <p class="article-intro">sigma client hacekr client</p>
+        <p class="article-intro">sigma 4= sigma 5 &gt; sigma 3</p>
       </div>
 
       <footer class="article-footer">
@@ -40,45 +44,5 @@
   </main>
 
   <footer class="site-signoff"><span>© real_sido</span><span>SIDO.LOL <i>·</i> BLOG</span></footer>
-
-  <script>
-    (() => {
-      const button = document.getElementById('copyButton');
-      const text = document.getElementById('copyText');
-      const label = button.querySelector('.copy-button-label');
-      let resetTimer;
-
-      async function copySnippet() {
-        const value = text.innerText.trim();
-        try {
-          if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(value);
-          } else {
-            const selection = window.getSelection();
-            const range = document.createRange();
-            range.selectNodeContents(text);
-            selection.removeAllRanges();
-            selection.addRange(range);
-            const copied = document.execCommand('copy');
-            selection.removeAllRanges();
-            if (!copied) throw new Error('Copy command was unavailable');
-          }
-          label.textContent = 'Copied!';
-          button.classList.add('copied');
-          window.clearTimeout(resetTimer);
-          resetTimer = window.setTimeout(() => {
-            label.textContent = 'Copy text';
-            button.classList.remove('copied');
-          }, 1600);
-        } catch (error) {
-          label.textContent = 'Select & copy';
-          window.clearTimeout(resetTimer);
-          resetTimer = window.setTimeout(() => { label.textContent = 'Copy text'; }, 1800);
-        }
-      }
-
-      button.addEventListener('click', copySnippet);
-    })();
-  </script>
 </body>
 </html>

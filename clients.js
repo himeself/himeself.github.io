@@ -115,10 +115,21 @@ const archivedClients = [
 
     function makeCard(client) {
         const card = element('article', 'client-card');
+        const clientSlug = client.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        card.id = clientSlug;
         if (['Sigma 5', 'Sigma 4.11', 'Zeroday', 'Radium'].includes(client.name)) {
             card.classList.add('client-card-featured');
         }
         const visual = element('div', 'client-card-visual');
+        const visualThemes = {
+            'Moon X': 'moon-x',
+            'Moon 3': 'moon-3',
+            Fan: 'fan',
+            Astolfo: 'astolfo',
+            Exhibition: 'exhibition',
+            Tenacity: 'tenacity'
+        };
+        if (visualThemes[client.name]) card.classList.add(`client-card-${visualThemes[client.name]}`);
         const imageUrl = safeUrl(client.image);
         if (imageUrl) {
             const image = element('img', 'client-card-image');
@@ -173,6 +184,10 @@ const archivedClients = [
             instructionsDialog.showModal();
         });
         actions.prepend(instructions);
+        const configs = element('a', 'client-action client-configs', 'Configs ↗');
+        configs.href = `configs.html?client=${encodeURIComponent(clientSlug)}#client-detail`;
+        configs.setAttribute('aria-label', `View ${client.name} configs and scripts`);
+        actions.append(configs);
         body.append(actions);
         card.append(body);
         return card;

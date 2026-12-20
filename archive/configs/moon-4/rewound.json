@@ -1,0 +1,2987 @@
+{
+  "name": "rewound",
+  "modules": [
+    {
+      "name": "AutoClicker",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "cps",
+          "value": 14.0
+        },
+        {
+          "name": "auto-block",
+          "value": true
+        },
+        {
+          "name": "target-hurt-time-sync",
+          "value": true
+        },
+        {
+          "name": "remove-air-swing-delay",
+          "value": true
+        },
+        {
+          "name": "double",
+          "value": true
+        },
+        {
+          "name": "force-balanced-deviation",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "TargetStrafe",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "radius",
+          "value": 1.8
+        },
+        {
+          "name": "points",
+          "value": 23
+        },
+        {
+          "name": "only-space",
+          "value": true
+        },
+        {
+          "name": "draw-points",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "ESP",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "targets",
+          "value": [
+            "SELF",
+            "PLAYER"
+          ]
+        },
+        {
+          "name": "two-d",
+          "value": false
+        },
+        {
+          "name": "two-d-box-enabled",
+          "value": true
+        },
+        {
+          "name": "two-d-box-color",
+          "value": -1
+        },
+        {
+          "name": "two-d-box-occluded",
+          "value": false
+        },
+        {
+          "name": "two-d-box-occluded-color",
+          "value": -48060
+        },
+        {
+          "name": "two-d-box-infill",
+          "value": false
+        },
+        {
+          "name": "two-d-box-cornered",
+          "value": false
+        },
+        {
+          "name": "two-d-box-cornered-corner-factor",
+          "value": 2.0
+        },
+        {
+          "name": "two-d-box-cornered-relative",
+          "value": true
+        },
+        null,
+        {
+          "name": "two-d-name-enabled",
+          "value": true
+        },
+        {
+          "name": "two-d-name-custom-color",
+          "value": false
+        },
+        {
+          "name": "two-d-name-color",
+          "value": -1
+        },
+        null,
+        {
+          "name": "two-d-health-enabled",
+          "value": true
+        },
+        {
+          "name": "two-d-show-health",
+          "value": true
+        },
+        {
+          "name": "two-d-health-color-type",
+          "value": 0
+        },
+        {
+          "name": "two-d-health-color-one",
+          "value": -1
+        },
+        {
+          "name": "two-d-health-color-two",
+          "value": -65536
+        },
+        null,
+        {
+          "name": "two-d-armor-enabled",
+          "value": true
+        },
+        {
+          "name": "two-d-armor-color-type",
+          "value": 0
+        },
+        {
+          "name": "two-d-armor-color-one",
+          "value": -1
+        },
+        {
+          "name": "two-d-armor-color-two",
+          "value": -65536
+        },
+        null,
+        {
+          "name": "two-d-item-enabled",
+          "value": true
+        },
+        {
+          "name": "two-d-item-name",
+          "value": true
+        },
+        {
+          "name": "two-d-item-tex",
+          "value": false
+        },
+        {
+          "name": "two-d-item-color",
+          "value": -1
+        },
+        null,
+        {
+          "name": "two-d-indicator-enabled",
+          "value": false
+        },
+        {
+          "name": "two-d-indicator-types",
+          "value": [
+            "BLOCK"
+          ]
+        },
+        null,
+        {
+          "name": "glow",
+          "value": false
+        },
+        {
+          "name": "glow-outline-intensity",
+          "value": 16
+        },
+        {
+          "name": "glow-alpha-bezier",
+          "begin": 1.0,
+          "end": 0.3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 1.0
+            },
+            {
+              "x": 0.6,
+              "y": 1.0
+            }
+          ]
+        },
+        {
+          "name": "glow-blur-type",
+          "value": 0
+        },
+        {
+          "name": "glow-iterations",
+          "value": 2
+        },
+        {
+          "name": "glow-radius",
+          "value": 3.0
+        },
+        {
+          "name": "glow-alpha",
+          "value": 1.0
+        },
+        {
+          "name": "glow-bloom-levels",
+          "value": 5
+        },
+        {
+          "name": "glow-bloom-spread",
+          "value": 2.0
+        },
+        {
+          "name": "glow-bloom-intensity",
+          "value": 1.0
+        },
+        {
+          "name": "glow-bloom-opacity",
+          "value": 0.3
+        },
+        {
+          "name": "glow-smoothing",
+          "value": 1.0
+        },
+        {
+          "name": "glow-cut-inside",
+          "value": false
+        },
+        {
+          "name": "glow-distance-scale",
+          "value": false
+        },
+        {
+          "name": "glow-scale-distance",
+          "value": 8.0
+        },
+        {
+          "name": "glow-min-radius",
+          "value": 2
+        },
+        null,
+        {
+          "name": "outline",
+          "value": true
+        },
+        {
+          "name": "outline-outline-intensity",
+          "value": 1
+        },
+        {
+          "name": "outline-brightness",
+          "value": 0.0
+        },
+        {
+          "name": "outline-contrast",
+          "value": 1.0
+        },
+        {
+          "name": "outline-saturation",
+          "value": 1.0
+        },
+        null,
+        {
+          "name": "glow-player-color",
+          "value": -161275
+        },
+        {
+          "name": "glow-animal-color",
+          "value": -15335949
+        },
+        {
+          "name": "glow-mobs-color",
+          "value": -13697734
+        },
+        {
+          "name": "glow-occluded-colors",
+          "value": false
+        },
+        {
+          "name": "glow-player-occluded-color",
+          "value": -1754827
+        },
+        {
+          "name": "glow-animal-occluded-color",
+          "value": -15888502
+        },
+        {
+          "name": "glow-mobs-occluded-color",
+          "value": -14972382
+        },
+        {
+          "name": "glow-hurttime-color",
+          "value": -175277
+        },
+        {
+          "name": "glow-hurttime-fade",
+          "value": false
+        },
+        null,
+        {
+          "name": "box",
+          "value": false
+        },
+        {
+          "name": "box-normal-color",
+          "value": -16776961
+        },
+        {
+          "name": "box-mark-target",
+          "value": true
+        },
+        {
+          "name": "box-target-color",
+          "value": -65536
+        },
+        {
+          "name": "box-occluded",
+          "value": false
+        },
+        {
+          "name": "box-occluded-normal-color",
+          "value": -65536
+        },
+        {
+          "name": "box-occluded-target-color",
+          "value": -5636096
+        },
+        {
+          "name": "box-opacity",
+          "value": 0.31
+        },
+        {
+          "name": "box-outline",
+          "value": true
+        },
+        {
+          "name": "box-width-expansion",
+          "value": 0.0
+        },
+        {
+          "name": "box-height-expansion",
+          "value": 0.0
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Reach",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "min-reach",
+          "value": 3.0
+        },
+        {
+          "name": "max-reach",
+          "value": 3.0
+        },
+        {
+          "name": "target-hurt-time-sync",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Sprint",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "omni",
+          "value": false
+        },
+        {
+          "name": "no-packets",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AutoTool",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "silent",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "TimeChanger",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "time",
+          "value": 8000
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "FullBright",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Tickbase",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "max-ticks",
+          "value": 10
+        },
+        {
+          "name": "delay-ticks",
+          "value": 500
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Pointers",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "targets",
+          "value": [
+            "PLAYER"
+          ]
+        },
+        {
+          "name": "size",
+          "value": 10.0
+        },
+        {
+          "name": "radius",
+          "value": 45.0
+        },
+        {
+          "name": "stretch",
+          "value": false
+        },
+        {
+          "name": "distance-colored",
+          "value": true
+        },
+        {
+          "name": "color",
+          "value": -1
+        },
+        {
+          "name": "opacity",
+          "value": 0.5
+        },
+        null,
+        {
+          "name": "box",
+          "value": false
+        },
+        {
+          "name": "name",
+          "value": true
+        },
+        {
+          "name": "distance",
+          "value": true
+        },
+        {
+          "name": "health",
+          "value": true
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AntiBot",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "verifications",
+          "value": [
+            "TICKS_EXISTED",
+            "SOUND"
+          ]
+        },
+        {
+          "name": "ping-mode",
+          "value": 0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Capes",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Phase",
+      "state": false,
+      "hidden": false,
+      "key": 24,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AutoDisable",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "modules",
+          "value": [
+            "KILL_AURA",
+            "FLIGHT",
+            "SPEED"
+          ]
+        },
+        {
+          "name": "scenarios",
+          "value": [
+            "DEATH",
+            "WORLD_SWITCH"
+          ]
+        },
+        {
+          "name": "fake-spectator",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Teams",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "name",
+          "value": true
+        },
+        {
+          "name": "team",
+          "value": true
+        },
+        {
+          "name": "wool",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "TargetHud",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "design",
+          "value": 0
+        },
+        {
+          "name": "sync-with-module-list",
+          "value": true
+        },
+        {
+          "name": "moon-color",
+          "value": -65536
+        },
+        {
+          "name": "blur-animation",
+          "value": true
+        },
+        {
+          "name": "x",
+          "value": 585.0
+        },
+        {
+          "name": "y",
+          "value": 351.0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Criticals",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "delay",
+          "value": 100
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "RenderProfiler",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "gpu-timing",
+          "value": true
+        },
+        {
+          "name": "window-frames",
+          "value": 120
+        },
+        {
+          "name": "hide-below",
+          "value": 0.02
+        },
+        {
+          "name": "show-dispatchers",
+          "value": true
+        },
+        {
+          "name": "show-counters",
+          "value": true
+        },
+        {
+          "name": "overlay-scale",
+          "value": 0.75
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Disabler",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 3
+        },
+        {
+          "name": "vulcan-strafe-jump",
+          "value": false
+        },
+        {
+          "name": "vulcan-scaffold",
+          "value": false
+        },
+        {
+          "name": "vulcan-velocity",
+          "value": false
+        },
+        {
+          "name": "teleport-delay",
+          "value": 40
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "HitBox",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "expansion",
+          "value": 0.0
+        },
+        {
+          "name": "spoof-vector",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AutoPlay",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "delay",
+          "value": 2000
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "StorageEsp",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "two-d",
+          "value": true
+        },
+        {
+          "name": "two-d-box-enabled",
+          "value": true
+        },
+        {
+          "name": "two-d-box-cornered",
+          "value": false
+        },
+        {
+          "name": "two-d-box-cornered-relative",
+          "value": true
+        },
+        {
+          "name": "two-d-box-cornered-corner-factor",
+          "value": 2.0
+        },
+        {
+          "name": "two-d-box-infill",
+          "value": false
+        },
+        {
+          "name": "two-d-box-norm-color",
+          "value": -1
+        },
+        {
+          "name": "two-d-box-red-color",
+          "value": -65536
+        },
+        {
+          "name": "two-d-box-end-color",
+          "value": -20561
+        },
+        {
+          "name": "two-d-box-occluded",
+          "value": false
+        },
+        {
+          "name": "two-d-box-norm-occluded-color",
+          "value": -7829368
+        },
+        {
+          "name": "two-d-box-red-occluded-color",
+          "value": -7864320
+        },
+        {
+          "name": "two-d-box-end-occluded-color",
+          "value": -7851162
+        },
+        null,
+        {
+          "name": "glow",
+          "value": false
+        },
+        {
+          "name": "glow-norm-color",
+          "value": -16776961
+        },
+        {
+          "name": "glow-red-color",
+          "value": -65536
+        },
+        {
+          "name": "glow-end-color",
+          "value": -20561
+        },
+        {
+          "name": "glow-occluded",
+          "value": false
+        },
+        {
+          "name": "glow-norm-occluded-color",
+          "value": -16759638
+        },
+        {
+          "name": "glow-red-occluded-color",
+          "value": -7864320
+        },
+        {
+          "name": "glow-end-occluded-color",
+          "value": -7851162
+        },
+        {
+          "name": "outline",
+          "value": false
+        },
+        null,
+        {
+          "name": "box",
+          "value": false
+        },
+        {
+          "name": "box-outline",
+          "value": true
+        },
+        {
+          "name": "box-opacity",
+          "value": 0.31
+        },
+        null,
+        {
+          "name": "box-norm-color",
+          "value": -16776961
+        },
+        {
+          "name": "box-red-color",
+          "value": -65536
+        },
+        {
+          "name": "box-end-color",
+          "value": -20561
+        },
+        {
+          "name": "box-occluded",
+          "value": false
+        },
+        {
+          "name": "box-norm-occluded-color",
+          "value": -16759638
+        },
+        {
+          "name": "box-red-occluded-color",
+          "value": -7864320
+        },
+        {
+          "name": "box-end-occluded-color",
+          "value": -7851162
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "BedBreaker",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "radius",
+          "value": 4
+        },
+        {
+          "name": "only-rotate-on-packet",
+          "value": true
+        },
+        {
+          "name": "show-swing",
+          "value": true
+        },
+        {
+          "name": "packet-break",
+          "value": true
+        },
+        {
+          "name": "break-block-above",
+          "value": false
+        },
+        {
+          "name": "maintain-ground-speed",
+          "value": true
+        },
+        {
+          "name": "mark-breaking-block",
+          "value": true
+        },
+        {
+          "name": "color-by-progress",
+          "value": true
+        },
+        {
+          "name": "progress-color",
+          "value": -1
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "CustomMinecraft",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "replace-ips",
+          "value": false
+        },
+        {
+          "name": "detection-strings",
+          "available": [
+            "hypixel.net"
+          ],
+          "value": "hypixel.net"
+        },
+        {
+          "name": "scoreboard",
+          "value": true
+        },
+        {
+          "name": "chat",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "NoRotate",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "ClickGUI",
+      "state": false,
+      "hidden": false,
+      "key": 54,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "post-processing",
+          "value": true
+        },
+        {
+          "name": "modern-animation",
+          "value": 1
+        },
+        {
+          "name": "grayscale",
+          "value": false
+        },
+        {
+          "name": "blur-game",
+          "value": false
+        },
+        {
+          "name": "blur-game-strength",
+          "value": 4.0
+        },
+        {
+          "name": "scale",
+          "value": 1.0
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "PacketSniffer",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "print-methods",
+          "value": [
+            "GAME_CHAT"
+          ]
+        },
+        {
+          "name": "sniffed-packets",
+          "value": [
+            "TELEPORT",
+            "TRANSACTION",
+            "VELOCITY",
+            "KEEPALIVE"
+          ]
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Glint",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "color",
+          "value": -3528407
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "KillAura",
+      "state": false,
+      "hidden": false,
+      "key": 48,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "aim-reach",
+          "value": 3.6
+        },
+        {
+          "name": "reach",
+          "value": 3.5
+        },
+        {
+          "name": "cps",
+          "value": 20
+        },
+        {
+          "name": "velocity-attack-sync",
+          "value": false
+        },
+        {
+          "name": "targets",
+          "value": [
+            "PLAYERS"
+          ]
+        },
+        {
+          "name": "selection-mode",
+          "value": 1
+        },
+        {
+          "name": "switch-delay",
+          "value": 50
+        },
+        {
+          "name": "sorting-type",
+          "value": 0
+        },
+        null,
+        {
+          "name": "rotate",
+          "value": true
+        },
+        {
+          "name": "correct-movement",
+          "value": false
+        },
+        {
+          "name": "silently-correct",
+          "value": false
+        },
+        {
+          "name": "rotation-speed",
+          "value": 90.0
+        },
+        {
+          "name": "only-rotate-when-needed",
+          "value": false
+        },
+        {
+          "name": "dont-rotate-in-hitbox",
+          "value": true
+        },
+        {
+          "name": "prevent-back-snap",
+          "value": false
+        },
+        {
+          "name": "randomization-types",
+          "value": []
+        },
+        {
+          "name": "circular-speed",
+          "value": 0.5
+        },
+        {
+          "name": "randomization-amount",
+          "value": 2.5
+        },
+        null,
+        {
+          "name": "click-pattern",
+          "value": 1
+        },
+        {
+          "name": "double",
+          "value": true
+        },
+        {
+          "name": "force-balanced-deviation",
+          "value": true
+        },
+        {
+          "name": "force-click-on-tickbase",
+          "value": true
+        },
+        {
+          "name": "real-click",
+          "value": false
+        },
+        {
+          "name": "ignore-blocking",
+          "value": false
+        },
+        null,
+        {
+          "name": "auto-block",
+          "value": true
+        },
+        {
+          "name": "click-auto-block",
+          "value": false
+        },
+        {
+          "name": "unblock-on-attack",
+          "value": false
+        },
+        {
+          "name": "auto-block-mode",
+          "value": 1
+        },
+        {
+          "name": "click-auto-block-mode",
+          "value": 0
+        },
+        {
+          "name": "watchdog-alternative",
+          "value": false
+        },
+        null,
+        {
+          "name": "allow-with-scaffold",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AntiResourceExploit",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "NoFall",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "nofall-packet-setground",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "SpeedMine",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "use-percentage",
+          "value": false
+        },
+        {
+          "name": "normal-speed",
+          "value": 0.2
+        },
+        {
+          "name": "percentage-speed",
+          "value": 50.0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Flight",
+      "state": false,
+      "hidden": false,
+      "key": 33,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 7
+        },
+        {
+          "name": "vanilla-vertical-speed",
+          "value": 2.1
+        },
+        {
+          "name": "vanilla-horizontal-speed",
+          "value": 2.9
+        },
+        {
+          "name": "funcraft-speed",
+          "value": 2.0
+        },
+        {
+          "name": "verus-delay-transactions",
+          "value": true
+        },
+        {
+          "name": "verus-delay-ticks",
+          "value": 15
+        },
+        {
+          "name": "verus-wait-for-delay",
+          "value": true
+        },
+        {
+          "name": "watchdog-boost",
+          "value": true
+        },
+        {
+          "name": "watchdog-wait-for-damage",
+          "value": true
+        },
+        {
+          "name": "watchdog-speed",
+          "value": 3.0
+        },
+        {
+          "name": "watchdog-drop-fly",
+          "value": true
+        },
+        {
+          "name": "watchdog-drop-fly-speed",
+          "value": 3.0
+        },
+        {
+          "name": "watchdog-timer-boost",
+          "value": true
+        },
+        {
+          "name": "watchdog-timer-amount",
+          "value": 2.0
+        },
+        {
+          "name": "watchdog-timer-duration",
+          "value": 500
+        },
+        {
+          "name": "watchdog-silent-timer",
+          "value": true
+        },
+        {
+          "name": "view-bobbing",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "SessionInformation",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "servers",
+          "available": [
+            "hypixel.net"
+          ],
+          "value": "hypixel.net"
+        },
+        {
+          "name": "auto-detect-server",
+          "value": false
+        },
+        {
+          "name": "render-scale",
+          "value": 1.0
+        },
+        {
+          "name": "colorful",
+          "value": false
+        },
+        {
+          "name": "low-alpha-text",
+          "value": false
+        },
+        {
+          "name": "sync-with-module-list",
+          "value": true
+        },
+        {
+          "name": "color",
+          "value": -65536
+        },
+        null,
+        null,
+        {
+          "name": "x",
+          "value": 5.0
+        },
+        {
+          "name": "y",
+          "value": 79.0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AntiVoid",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "fall-distance",
+          "value": 5.0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Trajectories",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "color",
+          "value": -1
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "NoJumpDelay",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Blink",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "sorting-type",
+          "value": 0
+        },
+        {
+          "name": "delay",
+          "value": 500
+        },
+        {
+          "name": "smooth-increase",
+          "value": true
+        },
+        {
+          "name": "smooth-increase-percentage",
+          "value": 100
+        },
+        {
+          "name": "flush-actions",
+          "value": []
+        },
+        {
+          "name": "exit-ignore-wtap",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "NoSlowDown",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "features",
+          "value": [
+            "SNEAKING",
+            "SPRINTING",
+            "BLOCKS",
+            "CONSUMABLE",
+            "SWORDS"
+          ]
+        },
+        {
+          "name": "bypass-mode",
+          "value": 0
+        },
+        {
+          "name": "re-block",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Speed",
+      "state": false,
+      "hidden": false,
+      "key": 19,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 9
+        },
+        {
+          "name": "lower-jump-motion",
+          "value": false
+        },
+        {
+          "name": "wd-damage-boost",
+          "value": false
+        },
+        {
+          "name": "wd-damage-boost-amount",
+          "value": 2.5
+        },
+        {
+          "name": "verus-mode",
+          "value": 1
+        },
+        {
+          "name": "strafe-fast",
+          "value": true
+        },
+        {
+          "name": "hurt-time-boost",
+          "value": false
+        },
+        {
+          "name": "hurt-time-boost-amount",
+          "value": 1.0
+        },
+        {
+          "name": "universo-damage-boost",
+          "value": false
+        },
+        {
+          "name": "universo-damage-boost-amount",
+          "value": 2.5
+        },
+        {
+          "name": "vanilla-jump",
+          "value": true
+        },
+        {
+          "name": "vanilla-speed",
+          "value": 0.5
+        },
+        {
+          "name": "old-ncp-damage-boost",
+          "value": false
+        },
+        {
+          "name": "old-ncp-damage-boost-strength",
+          "value": 1.8
+        },
+        {
+          "name": "ncp-fast-fall",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "ModelModifier",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "self-modifiers",
+          "value": [
+            "HIDE_ARMOR"
+          ]
+        },
+        {
+          "name": "other-modifiers",
+          "value": [
+            "BABY",
+            "RIDING"
+          ]
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AntiFireball",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "range",
+          "value": 5.0
+        },
+        {
+          "name": "rotate",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "GuiMove",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "allow-in-inventories",
+          "value": true
+        },
+        {
+          "name": "cancel-open",
+          "value": false
+        },
+        {
+          "name": "watchdog",
+          "value": false
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "LongJump",
+      "state": false,
+      "hidden": false,
+      "key": 0,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "vanilla-height",
+          "value": 0.42
+        },
+        {
+          "name": "vanilla-speed",
+          "value": 1.0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "ThePit",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "automath",
+          "value": true
+        },
+        {
+          "name": "auto-use-features",
+          "value": [
+            "AAA_RATED_STEAK",
+            "FRACTURED_SOUL",
+            "GOLDEN_HEAD",
+            "RAGE_POTATO"
+          ]
+        },
+        {
+          "name": "hide-rewound-bots",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Timer",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "speed",
+          "value": 1.0
+        },
+        {
+          "name": "charge-speed",
+          "value": 0.3
+        },
+        {
+          "name": "tick-delay",
+          "value": false
+        },
+        {
+          "name": "ticks",
+          "value": 1.0
+        },
+        {
+          "name": "balance-overlay",
+          "value": false
+        },
+        {
+          "name": "colorful-background",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "PingSpoof",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "latency",
+          "value": 250
+        },
+        {
+          "name": "delayed-packets",
+          "value": [
+            "VELOCITY",
+            "KEEPALIVE",
+            "TRANSACTION",
+            "TELEPORT"
+          ]
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "RichPresence",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "InventoryManager",
+      "state": true,
+      "hidden": false,
+      "key": 50,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "inventory-mode",
+          "value": 1
+        },
+        {
+          "name": "features",
+          "value": [
+            "AUTO_CLEAN",
+            "AUTO_SOUP",
+            "AUTO_ARMOR",
+            "SORT_ITEMS",
+            "AUTO_POTION"
+          ]
+        },
+        null,
+        {
+          "name": "delay",
+          "value": 150
+        },
+        {
+          "name": "delay-randomization",
+          "value": 50
+        },
+        {
+          "name": "ignore-custom-display-names",
+          "value": true
+        },
+        {
+          "name": "potion-throw-delay",
+          "value": 500
+        },
+        {
+          "name": "allowed-potions",
+          "value": [
+            "SPEED",
+            "RESISTANCE",
+            "INSTANT_HEAL",
+            "REGENERATION"
+          ]
+        },
+        {
+          "name": "activation-health",
+          "value": 15
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Animations",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 1
+        },
+        {
+          "name": "slow-animation-down",
+          "value": true
+        },
+        {
+          "name": "slow-down-strength",
+          "value": 5
+        },
+        {
+          "name": "always-translate",
+          "value": false
+        },
+        {
+          "name": "x-pos",
+          "value": 0.0
+        },
+        {
+          "name": "y-pos",
+          "value": 0.0
+        },
+        {
+          "name": "scale",
+          "value": 1.0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "ScaffoldWalk",
+      "state": false,
+      "hidden": false,
+      "key": 47,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "edge-detection",
+          "value": 0
+        },
+        {
+          "name": "edge-box-size",
+          "value": 0.25
+        },
+        {
+          "name": "search-radius",
+          "value": 3.5
+        },
+        {
+          "name": "switch-to-block",
+          "value": true
+        },
+        {
+          "name": "switch-silently",
+          "value": false
+        },
+        null,
+        {
+          "name": "tower",
+          "value": true
+        },
+        {
+          "name": "tower-mode",
+          "value": 1
+        },
+        {
+          "name": "allow-sprinting",
+          "value": true
+        },
+        {
+          "name": "sprint-mode",
+          "value": 0
+        },
+        {
+          "name": "hypixel-slow-sprint",
+          "value": true
+        },
+        {
+          "name": "un-sprint-on-place",
+          "value": false
+        },
+        {
+          "name": "keep-y",
+          "value": true
+        },
+        {
+          "name": "breezly-pattern",
+          "value": false
+        },
+        {
+          "name": "breezlyDelay",
+          "value": 2
+        },
+        {
+          "name": "safe-walk-mode",
+          "value": 2
+        },
+        {
+          "name": "correct-movement",
+          "value": false
+        },
+        {
+          "name": "limit-movement-speed",
+          "value": false
+        },
+        {
+          "name": "speed-limit",
+          "value": 0.2
+        },
+        {
+          "name": "sneak-features",
+          "value": []
+        },
+        {
+          "name": "min-sneak-duration",
+          "value": 1
+        },
+        {
+          "name": "max-sneak-duration",
+          "value": 1
+        },
+        {
+          "name": "sneak-activation-delay",
+          "value": 1
+        },
+        {
+          "name": "sneak-activation-distance",
+          "value": 1.5
+        },
+        {
+          "name": "swing-after-place",
+          "value": false
+        },
+        {
+          "name": "raytrace",
+          "value": false
+        },
+        {
+          "name": "miss-click-chance",
+          "value": 0
+        },
+        {
+          "name": "double-click-chance",
+          "value": 10
+        },
+        null,
+        null,
+        null,
+        {
+          "name": "rotate",
+          "value": true
+        },
+        {
+          "name": "back-on-start",
+          "value": true
+        },
+        {
+          "name": "keep-rotation",
+          "value": true
+        },
+        {
+          "name": "only-rotate-if-required",
+          "value": false
+        },
+        {
+          "name": "middle-point",
+          "value": false
+        },
+        {
+          "name": "use-sensitivity",
+          "value": false
+        },
+        {
+          "name": "rotation-speed",
+          "value": 180
+        },
+        {
+          "name": "rotation-mode",
+          "value": 1
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Camera",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "limit-hud-fps",
+          "value": true
+        },
+        {
+          "name": "batch-rendering-entity",
+          "value": false
+        },
+        {
+          "name": "entity-culling",
+          "value": false
+        },
+        {
+          "name": "particle-culling",
+          "value": false
+        },
+        {
+          "name": "disable-armor-stands",
+          "value": true
+        },
+        {
+          "name": "disable-particle-lighting",
+          "value": true
+        },
+        {
+          "name": "layer-lod",
+          "value": false
+        },
+        null,
+        {
+          "name": "max-entity-distance",
+          "value": 64
+        },
+        {
+          "name": "max-tile-entity-distance",
+          "value": 64
+        },
+        {
+          "name": "layer-lod-distance",
+          "value": 24
+        },
+        null,
+        {
+          "name": "no-hurt-cam",
+          "value": false
+        },
+        {
+          "name": "hand-only-bobbing",
+          "value": false
+        },
+        {
+          "name": "hide-boss-bar",
+          "value": false
+        },
+        {
+          "name": "hide-title",
+          "value": false
+        },
+        {
+          "name": "hide-achievements",
+          "value": false
+        },
+        {
+          "name": "hide-score-index",
+          "value": false
+        },
+        {
+          "name": "remove-speed-effect",
+          "value": false
+        },
+        {
+          "name": "hide-ground-items",
+          "value": false
+        },
+        {
+          "name": "hide-vanilla-nametags",
+          "value": false
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AutoRespawn",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "FastUse",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "fastuse-timer-amount",
+          "value": 1.3
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Nametags",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "targets",
+          "value": [
+            "PLAYER",
+            "SELF"
+          ]
+        },
+        {
+          "name": "health",
+          "value": true
+        },
+        {
+          "name": "distance",
+          "value": true
+        },
+        null,
+        {
+          "name": "separate-information",
+          "value": true
+        },
+        {
+          "name": "round",
+          "value": true
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Velocity",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "horizontal-mod",
+          "value": 0
+        },
+        {
+          "name": "vertical-mod",
+          "value": 0
+        },
+        {
+          "name": "vertical-delay",
+          "value": 0
+        },
+        {
+          "name": "modifier-duration",
+          "value": 1
+        },
+        {
+          "name": "reverse-horizontal",
+          "value": false
+        },
+        {
+          "name": "reverse-vertical",
+          "value": false
+        },
+        {
+          "name": "allow-cancel",
+          "value": false
+        },
+        {
+          "name": "delayed-stack-velocities",
+          "value": true
+        },
+        {
+          "name": "delayed-timeout-ticks",
+          "value": 12
+        },
+        {
+          "name": "modify-explosions",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "ChestStealer",
+      "state": true,
+      "hidden": false,
+      "key": 50,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "ignore-trash",
+          "value": true
+        },
+        {
+          "name": "shuffle",
+          "value": false
+        },
+        {
+          "name": "miss",
+          "value": false
+        },
+        {
+          "name": "silent",
+          "value": true
+        },
+        {
+          "name": "render-gui",
+          "value": true
+        },
+        {
+          "name": "game-gui",
+          "value": false
+        },
+        {
+          "name": "custom-inventory",
+          "value": false
+        },
+        {
+          "name": "delay",
+          "value": 150
+        },
+        {
+          "name": "delay-randomization",
+          "value": 50
+        },
+        {
+          "name": "miss-chance",
+          "value": 20
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "SafeWalk",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "only-if-necessary",
+          "value": true
+        },
+        {
+          "name": "sneak",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AntiBlind",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "HUD",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "custom-font-type",
+          "value": 0
+        },
+        {
+          "name": "scale",
+          "value": 1.0
+        },
+        {
+          "name": "al-enabled",
+          "value": true
+        },
+        {
+          "name": "shown-categories",
+          "value": [
+            "COMBAT",
+            "PLAYER",
+            "EXPLOIT",
+            "SCRIPTS",
+            "MOVEMENT",
+            "VISUAL"
+          ]
+        },
+        {
+          "name": "al-custom-font",
+          "value": true
+        },
+        {
+          "name": "al-font-size",
+          "value": 9.0
+        },
+        {
+          "name": "al-text-shadow",
+          "value": true
+        },
+        {
+          "name": "al-module-name-formatting",
+          "value": 0
+        },
+        {
+          "name": "al-suffix-type",
+          "value": 0
+        },
+        null,
+        {
+          "name": "al-text-color",
+          "value": 1
+        },
+        {
+          "name": "al-clickgui-color",
+          "value": false
+        },
+        {
+          "name": "al-color-one",
+          "value": -10295554
+        },
+        {
+          "name": "al-color-two",
+          "value": -7458050
+        },
+        {
+          "name": "al-fade-offset",
+          "value": 0.8
+        },
+        null,
+        {
+          "name": "al-background",
+          "value": true
+        },
+        {
+          "name": "al-background-color",
+          "value": -16777216
+        },
+        {
+          "name": "al-background-opacity",
+          "value": 80
+        },
+        {
+          "name": "al-background-colored-glow",
+          "value": false
+        },
+        {
+          "name": "al-rounded",
+          "value": false
+        },
+        {
+          "name": "al-radius",
+          "value": 4.0
+        },
+        null,
+        {
+          "name": "al-sidebar",
+          "value": true
+        },
+        {
+          "name": "al-sidebar-type",
+          "value": 0
+        },
+        {
+          "name": "al-outline-width",
+          "value": 1.0
+        },
+        {
+          "name": "al-sidebar-color",
+          "value": 0
+        },
+        {
+          "name": "al-color-one-sb",
+          "value": -1
+        },
+        {
+          "name": "al-color-two-sb",
+          "value": -1
+        },
+        {
+          "name": "al-fade-offset-sb",
+          "value": 0.8
+        },
+        null,
+        {
+          "name": "al-offset",
+          "value": 0
+        },
+        {
+          "name": "al-spacing",
+          "value": 3
+        },
+        {
+          "name": "al-hor-spacing",
+          "value": 3.0
+        },
+        null,
+        null,
+        {
+          "name": "wm-enabled",
+          "value": true
+        },
+        {
+          "name": "wm-mode",
+          "value": 1
+        },
+        {
+          "name": "wm-clientname",
+          "value": "Moon"
+        },
+        {
+          "name": "wm-custom-font",
+          "value": true
+        },
+        {
+          "name": "wm-color",
+          "value": 0
+        },
+        {
+          "name": "wm-color-one",
+          "value": -1
+        },
+        {
+          "name": "wm-color-two",
+          "value": -1
+        },
+        null,
+        {
+          "name": "info-fps-enabled",
+          "value": true
+        },
+        {
+          "name": "info-bps-enabled",
+          "value": true
+        },
+        {
+          "name": "info-build-enabled",
+          "value": true
+        },
+        {
+          "name": "info-custom-font",
+          "value": true
+        },
+        {
+          "name": "info-prefix-color",
+          "value": 0
+        },
+        {
+          "name": "info-prefix-col-one",
+          "value": -1
+        },
+        {
+          "name": "info-prefix-col-two",
+          "value": -1
+        },
+        null,
+        {
+          "name": "pot-enabled",
+          "value": true
+        },
+        {
+          "name": "pot-show-icons",
+          "value": true
+        },
+        {
+          "name": "pot-custom-font",
+          "value": true
+        },
+        null,
+        {
+          "name": "pit-event-tracker",
+          "value": false
+        },
+        {
+          "name": "pit-event-tracker-style",
+          "value": 0
+        },
+        {
+          "name": "pit-event-tracker-running",
+          "value": true
+        },
+        {
+          "name": "pit-event-tracker-major",
+          "value": false
+        },
+        {
+          "name": "pit-event-tracker-hide-title",
+          "value": false
+        },
+        null,
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "FastPlace",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "block-only",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Step",
+      "state": true,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 1
+        },
+        {
+          "name": "ncpHeight",
+          "value": 1.5
+        },
+        {
+          "name": "ncpSmooth",
+          "value": true
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "MiddleClickFriends",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "WTap",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "double-packet",
+          "value": false
+        },
+        {
+          "name": "tap-timing",
+          "value": 0
+        },
+        {
+          "name": "tick-delay",
+          "value": 9
+        },
+        {
+          "name": "randomize-delay",
+          "value": false
+        },
+        {
+          "name": "randomize-amount",
+          "value": 1
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Spider",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "Backtrack",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "mode",
+          "value": 0
+        },
+        {
+          "name": "lag-delay",
+          "value": 250
+        },
+        {
+          "name": "constant-smooth",
+          "value": true
+        },
+        {
+          "name": "constant-smooth-increase",
+          "value": 10
+        },
+        {
+          "name": "render-real-position",
+          "value": true
+        },
+        {
+          "name": "outline",
+          "value": true
+        },
+        {
+          "name": "show-on-attack",
+          "value": true
+        },
+        {
+          "name": "color",
+          "value": -1
+        },
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "name": "AntiPlate",
+      "state": false,
+      "hidden": false,
+      "key": -2147483648,
+      "inputSource": 0,
+      "pressType": 0,
+      "settings": [
+        {
+          "name": "individual-module-color",
+          "value": -1
+        }
+      ]
+    }
+  ],
+  "globals": {
+    "theme": [
+      {
+        "name": "accent",
+        "value": -16744453
+      }
+    ],
+    "effects": [
+      {
+        "name": "blur",
+        "value": true
+      },
+      {
+        "name": "blur-iterations",
+        "value": 3
+      },
+      {
+        "name": "blur-offset",
+        "value": 3
+      },
+      {
+        "name": "fog-blur",
+        "value": false
+      },
+      {
+        "name": "fog-blur-distance",
+        "value": 0.75
+      },
+      {
+        "name": "shadow",
+        "value": true
+      },
+      {
+        "name": "shadow-radius",
+        "value": 12.0
+      },
+      {
+        "name": "shadow-alpha",
+        "value": 1.0
+      },
+      {
+        "name": "hud-layer",
+        "value": true
+      },
+      {
+        "name": "notification-blur-animation",
+        "value": false
+      }
+    ]
+  }
+}

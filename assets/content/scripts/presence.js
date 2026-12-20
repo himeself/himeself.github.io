@@ -6,6 +6,8 @@
   const status = document.getElementById('discord-status');
   const name = document.getElementById('discord-name');
   const spotify = document.getElementById('discord-spotify');
+  const valorantPanel = document.getElementById('valorant-presence');
+  const valorantStatus = document.getElementById('valorant-status');
   const labels = {
     online: 'Online',
     idle: 'Idle',
@@ -31,6 +33,25 @@
     spotify.textContent = data.listening_to_spotify && song
       ? `♫ ${song}${artist ? ` — ${artist}` : ''}`
       : 'No song playing on Spotify';
+    if (valorantPanel) {
+      const activities = Array.isArray(data.activities) ? data.activities : [];
+      const game = activities.find(activity =>
+        activity && activity.type === 0 && typeof activity.name === 'string' && /\bvalorant\b/i.test(activity.name)
+      );
+      const mode = game && [game.details, game.state]
+        .filter(value => typeof value === 'string')
+        .join(' ');
+      if (state === 'offline') {
+        valorantPanel.dataset.status = 'offline';
+        valorantStatus.textContent = 'Offline';
+      } else if (!game) {
+        valorantPanel.dataset.status = 'idle';
+        valorantStatus.textContent = 'Idle';
+      } else {
+        valorantPanel.dataset.status = 'playing';
+        valorantStatus.textContent = /\bcompetitive\b/i.test(mode) ? 'Playing Competitive' : 'Playing VALORANT';
+      }
+    }
     lastUpdate = Date.now();
   }
 
@@ -39,6 +60,10 @@
     panel.dataset.status = 'unavailable';
     status.textContent = 'Unavailable';
     spotify.textContent = 'Could not load Discord presence';
+    if (valorantPanel) {
+      valorantPanel.dataset.status = 'unavailable';
+      valorantStatus.textContent = 'Unavailable';
+    }
   }
 
   async function refresh() {

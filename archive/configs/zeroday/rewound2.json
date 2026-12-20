@@ -1,0 +1,3465 @@
+{
+  "binds": true,
+  "modules": [
+    {
+      "settings": [
+        {
+          "value": "ZeroDay",
+          "name": "Client Name"
+        },
+        {
+          "value": "Exhibition",
+          "name": "Block"
+        },
+        {
+          "value": "1.8",
+          "name": "Hit"
+        },
+        {
+          "value": "Image",
+          "name": "Logo"
+        },
+        {
+          "value": 100.0,
+          "name": "Logo Opacity"
+        },
+        {
+          "value": true,
+          "name": "Show GUI"
+        },
+        {
+          "value": true,
+          "name": "LagAnimations"
+        },
+        {
+          "value": true,
+          "name": "Hud Blur"
+        },
+        {
+          "value": "ZeroDay",
+          "name": "Theme"
+        },
+        {
+          "value": "Lowkey",
+          "name": "TabGui"
+        },
+        {
+          "value": "Custom",
+          "name": "Font"
+        },
+        {
+          "value": "Chill",
+          "name": "Color"
+        },
+        {
+          "value": -6684928,
+          "name": "Custom Color"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Gui",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Armor"
+        },
+        {
+          "value": true,
+          "name": "FPS"
+        },
+        {
+          "value": true,
+          "name": "Coords"
+        },
+        {
+          "value": false,
+          "name": "Chunk"
+        },
+        {
+          "value": true,
+          "name": "BPS"
+        },
+        {
+          "value": false,
+          "name": "TPS"
+        },
+        {
+          "value": true,
+          "name": "Ping"
+        },
+        {
+          "value": true,
+          "name": "Time"
+        },
+        {
+          "value": true,
+          "name": "UID"
+        },
+        {
+          "value": false,
+          "name": "Username"
+        },
+        {
+          "value": true,
+          "name": "IRC"
+        },
+        {
+          "value": 0.0,
+          "name": "Armor X"
+        },
+        {
+          "value": 0.0,
+          "name": "Armor Y"
+        },
+        {
+          "value": "ZeroDay",
+          "name": "Hotbar"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Hotbar",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "ZeroDay",
+          "name": "Theme"
+        },
+        {
+          "value": "Rainbow",
+          "name": "Array"
+        },
+        {
+          "value": true,
+          "name": "Arraylist Boxes"
+        },
+        {
+          "value": "On",
+          "name": "Background"
+        },
+        {
+          "value": false,
+          "name": "Array Wave"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ArrayList",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 100.0,
+          "name": "X"
+        },
+        {
+          "value": 10.0,
+          "name": "Y"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "RearViewMirror",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "PickBlockFriend",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "MiddleClickCoords",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 50.0,
+          "name": "Volume"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "HentaiExplorer",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "1337",
+          "name": "Port"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "RemoteDesktop",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Draw3DPlayer",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "CurrentModule",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Physics",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "KineticSneak",
+      "keyBind": 38
+    },
+    {
+      "settings": [
+        {
+          "value": 1.0,
+          "name": "BlockID"
+        },
+        {
+          "value": 100.0,
+          "name": "Horizontal Range"
+        },
+        {
+          "value": 20.0,
+          "name": "Vertical Range"
+        },
+        {
+          "value": 0.2,
+          "name": "Opacity"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Search",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Dashboard",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Players",
+          "name": "Entities"
+        },
+        {
+          "value": false,
+          "name": "Invisibles"
+        },
+        {
+          "value": true,
+          "name": "With Speed"
+        },
+        {
+          "value": 5.2,
+          "name": "Range"
+        },
+        {
+          "value": 3.0,
+          "name": "Distance"
+        },
+        {
+          "value": 3.0,
+          "name": "Thickness"
+        },
+        {
+          "value": true,
+          "name": "Background"
+        },
+        {
+          "value": true,
+          "name": "Spin"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "TargetStrafe",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "CameraNoClip",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Debug Mode"
+        },
+        {
+          "value": false,
+          "name": "Live Code"
+        },
+        {
+          "value": false,
+          "name": "External Importing"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ZeroDevelop",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "AutoReport"
+        },
+        {
+          "value": true,
+          "name": "Ignore Team"
+        },
+        {
+          "value": true,
+          "name": "Ignore Friends"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "CheatDetection",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Trajectories",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "AutoBlock"
+        },
+        {
+          "value": true,
+          "name": "Players Only"
+        },
+        {
+          "value": true,
+          "name": "Ignore Nakeds"
+        },
+        {
+          "value": true,
+          "name": "Weapons Only"
+        },
+        {
+          "value": true,
+          "name": "AutoDisable"
+        },
+        {
+          "value": "7.0:11.0",
+          "name": "CPS"
+        },
+        {
+          "value": 4.0,
+          "name": "Range"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "TriggerBot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "IgnoreKick",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Hypixel",
+          "name": "Mode"
+        },
+        {
+          "value": 100.0,
+          "name": "Delay"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoPlay",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "BowAimbot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "360Item",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Strafe",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "BestSword",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 4.0,
+          "name": "Range"
+        },
+        {
+          "value": 18.0,
+          "name": "Speed"
+        },
+        {
+          "value": 40.0,
+          "name": "FOV"
+        },
+        {
+          "value": false,
+          "name": "Vertical Assist"
+        },
+        {
+          "value": true,
+          "name": "Smooth"
+        },
+        {
+          "value": false,
+          "name": "Ignore Menus"
+        },
+        {
+          "value": false,
+          "name": "Ignore Nakeds"
+        },
+        {
+          "value": false,
+          "name": "Weapons Only"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Aimbot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Allow Break"
+        },
+        {
+          "value": true,
+          "name": "Allow Sprint"
+        },
+        {
+          "value": true,
+          "name": "Allow Place"
+        },
+        {
+          "value": false,
+          "name": "Allow Inventory"
+        },
+        {
+          "value": false,
+          "name": "Assume Jesus"
+        },
+        {
+          "value": false,
+          "name": "Assume NoFall"
+        },
+        {
+          "value": false,
+          "name": "Assume Scaffold"
+        },
+        {
+          "value": false,
+          "name": "Assume Step"
+        },
+        {
+          "value": false,
+          "name": "Assume Safe Walk"
+        },
+        {
+          "value": false,
+          "name": "Diagonal Descend"
+        },
+        {
+          "value": true,
+          "name": "Allow Downward"
+        },
+        {
+          "value": false,
+          "name": "Allow Parkour"
+        },
+        {
+          "value": false,
+          "name": "Allow Parkour Place"
+        },
+        {
+          "value": false,
+          "name": "Sprint Ascends"
+        },
+        {
+          "value": false,
+          "name": "Avoidance"
+        },
+        {
+          "value": true,
+          "name": "Enter Portal"
+        },
+        {
+          "value": true,
+          "name": "Free Look"
+        },
+        {
+          "value": true,
+          "name": "AntiCheat Compatible"
+        },
+        {
+          "value": true,
+          "name": "Sprint In Water"
+        },
+        {
+          "value": true,
+          "name": "Legit Mine"
+        },
+        {
+          "value": 3.0,
+          "name": "Follow Radius"
+        },
+        {
+          "value": 120.0,
+          "name": "Axis Height"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Baritone",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "AutoDisable"
+        },
+        {
+          "value": 100.0,
+          "name": "Packets"
+        },
+        {
+          "value": "Written",
+          "name": "Item"
+        },
+        {
+          "value": "Custom",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Crasher",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 4.0,
+          "name": "Range"
+        },
+        {
+          "value": true,
+          "name": "Cakes"
+        },
+        {
+          "value": true,
+          "name": "Beds"
+        },
+        {
+          "value": true,
+          "name": "Eggs"
+        },
+        {
+          "value": false,
+          "name": "Beacons"
+        },
+        {
+          "value": false,
+          "name": "Through Blocks"
+        },
+        {
+          "value": false,
+          "name": "Legit"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "BedNuker",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Stop at Lava"
+        },
+        {
+          "value": false,
+          "name": "Wood"
+        },
+        {
+          "value": true,
+          "name": "Stone / Ores"
+        },
+        {
+          "value": true,
+          "name": "Dirt / Grass"
+        },
+        {
+          "value": false,
+          "name": "Plants"
+        },
+        {
+          "value": true,
+          "name": "Smart Walk"
+        },
+        {
+          "name": "Return"
+        },
+        {
+          "value": 12.0,
+          "name": "Stop at Y"
+        },
+        {
+          "value": 10.0,
+          "name": "Knowledge Radius"
+        },
+        {
+          "value": 4.0,
+          "name": "Reach"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "MinerBot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoOverlay",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "9.0:12.0",
+          "name": "Click Speed"
+        },
+        {
+          "value": true,
+          "name": "Allow Blocking"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoClicker",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Effects",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Throw Bows"
+        },
+        {
+          "value": true,
+          "name": "Manage Food"
+        },
+        {
+          "value": true,
+          "name": "Keep Best Weapon"
+        },
+        {
+          "value": true,
+          "name": "Clean Inventory"
+        },
+        {
+          "value": false,
+          "name": "While Still"
+        },
+        {
+          "value": false,
+          "name": "Auto Disable"
+        },
+        {
+          "value": "Bypass",
+          "name": "Mode"
+        },
+        {
+          "value": 64.0,
+          "name": "Leave Blocks"
+        },
+        {
+          "value": 50.0,
+          "name": "Throw Delay"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "InvManager",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Tools"
+        },
+        {
+          "value": true,
+          "name": "Misc Items"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "MurdererFinder",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ResumeDig",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "OldAAC",
+          "name": "Mode"
+        },
+        {
+          "value": true,
+          "name": "Fast"
+        },
+        {
+          "value": 1.0,
+          "name": "Motion Multiplier"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "HighJump",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Hat"
+        },
+        {
+          "value": true,
+          "name": "Jacket"
+        },
+        {
+          "value": true,
+          "name": "Left Leg"
+        },
+        {
+          "value": true,
+          "name": "Right Leg"
+        },
+        {
+          "value": true,
+          "name": "Left Sleeve"
+        },
+        {
+          "value": true,
+          "name": "Right Sleeve"
+        },
+        {
+          "value": true,
+          "name": "Randomness"
+        },
+        {
+          "value": "500.0:600.0",
+          "name": "Delay"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "SkinBlinker",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 40.0,
+          "name": "Opacity"
+        },
+        {
+          "value": "Rotation",
+          "name": "Justify Mode"
+        },
+        {
+          "value": false,
+          "name": "Invert Justify"
+        },
+        {
+          "value": 50.0,
+          "name": "Horizontal Justify"
+        },
+        {
+          "value": 50.0,
+          "name": "Vertical Justify"
+        },
+        {
+          "value": 1.0,
+          "name": "Resolution"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "CustomSky",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 1.0,
+          "name": "Amount Multiplier"
+        },
+        {
+          "value": true,
+          "name": "Always Face"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "SuperheroFX",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FastEat",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Watchdog",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Disabler",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Dawn",
+          "name": "Mode"
+        },
+        {
+          "value": "Clear",
+          "name": "Weather"
+        },
+        {
+          "value": 6000.0,
+          "name": "Time"
+        },
+        {
+          "value": 1.0,
+          "name": "Speed"
+        },
+        {
+          "value": 100.0,
+          "name": "Brightness"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Ambience",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 120.0,
+          "name": "Panel Width"
+        },
+        {
+          "value": 270.0,
+          "name": "Panel Height"
+        },
+        {
+          "value": true,
+          "name": "Swingy Drag"
+        },
+        {
+          "value": true,
+          "name": "Tooltips"
+        },
+        {
+          "value": true,
+          "name": "Darken Background"
+        },
+        {
+          "value": true,
+          "name": "Background Hue"
+        },
+        {
+          "value": true,
+          "name": "Background Blur"
+        },
+        {
+          "value": 15.0,
+          "name": "Blur Strength"
+        },
+        {
+          "value": "Soft",
+          "name": "Drop Shadow"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ClickGUI",
+      "keyBind": 54
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "SlideGUI",
+      "keyBind": 41
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoCaptcha",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "White",
+          "name": "Color"
+        },
+        {
+          "value": 1.0,
+          "name": "Thickness"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Skeletons",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Legit",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "KeepSneak",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Fast",
+          "name": "Speed"
+        },
+        {
+          "value": true,
+          "name": "AutoClose"
+        },
+        {
+          "value": false,
+          "name": "Aura"
+        },
+        {
+          "value": false,
+          "name": "NoGUI"
+        },
+        {
+          "value": true,
+          "name": "Hypixel"
+        },
+        {
+          "value": true,
+          "name": "Priority"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ChestSteal",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "GhostHand",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoSettings",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Gomme"
+        },
+        {
+          "value": false,
+          "name": "Spoof"
+        },
+        {
+          "value": false,
+          "name": "While Still"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoArmor",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 5.0,
+          "name": "X"
+        },
+        {
+          "value": 150.0,
+          "name": "Y"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Keystrokes",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ClickPearl",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FakeForge",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Players",
+          "name": "Entities"
+        },
+        {
+          "value": "Box",
+          "name": "Mode"
+        },
+        {
+          "value": false,
+          "name": "Invisibles"
+        },
+        {
+          "value": false,
+          "name": "Sleepers"
+        },
+        {
+          "value": true,
+          "name": "Death Check"
+        },
+        {
+          "value": "Rainbow",
+          "name": "Color"
+        },
+        {
+          "value": -1,
+          "name": "Custom Color"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ESP",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "EdgeJump",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "WallRun",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 1.0,
+          "name": "Multiplier"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FastBreak",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "SelfDestruct",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FastPlace",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoBypass",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 100.0,
+          "name": "Chance"
+        },
+        {
+          "value": "0.0:30.0",
+          "name": "Horizontal"
+        },
+        {
+          "value": "0.0:50.0",
+          "name": "Vertical"
+        },
+        {
+          "value": false,
+          "name": "Reverse"
+        },
+        {
+          "value": true,
+          "name": "Affect Explosions"
+        },
+        {
+          "value": true,
+          "name": "Affect Velocity"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Velocity",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "NCP",
+          "name": "Mode"
+        },
+        {
+          "value": 2.3,
+          "name": "Boost"
+        },
+        {
+          "value": false,
+          "name": "AutoDisable"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "LongJump",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 4.0,
+          "name": "Max Radius"
+        },
+        {
+          "value": true,
+          "name": "Walk"
+        },
+        {
+          "value": true,
+          "name": "Rotate"
+        },
+        {
+          "value": true,
+          "name": "Jump"
+        },
+        {
+          "value": true,
+          "name": "Sneak"
+        },
+        {
+          "value": true,
+          "name": "Change Slot"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AntiAFK",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Night Vision"
+        },
+        {
+          "value": true,
+          "name": "Anti Blindness"
+        },
+        {
+          "value": true,
+          "name": "Ambience Ctrl"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FullBright",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "EnchantMod",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 2.0,
+          "name": "Distance"
+        },
+        {
+          "value": 90.0,
+          "name": "Build Delay"
+        },
+        {
+          "value": 0.0,
+          "name": "Break Delay"
+        },
+        {
+          "name": "Trail"
+        },
+        {
+          "name": "Edit Blueprint"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoBuild",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Self",
+          "name": "Protecting"
+        },
+        {
+          "value": true,
+          "name": "Scoreboard"
+        },
+        {
+          "value": false,
+          "name": "Skin Spoof"
+        },
+        {
+          "value": true,
+          "name": "Hide Hentai"
+        },
+        {
+          "value": "Plancke",
+          "name": "Fake Name"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "StreamerMode",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Automatic",
+          "name": "Theme"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Compass",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Box",
+          "name": "Mode"
+        },
+        {
+          "value": "Distance",
+          "name": "Color"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ChestESP",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoRotate",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AimAssist",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoRender",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "NoSwing"
+        },
+        {
+          "value": "Hypixel",
+          "name": "Tower"
+        },
+        {
+          "value": false,
+          "name": "Eagle"
+        },
+        {
+          "value": true,
+          "name": "Diagonal"
+        },
+        {
+          "value": true,
+          "name": "SafeWalk"
+        },
+        {
+          "value": false,
+          "name": "No Sprint"
+        },
+        {
+          "value": true,
+          "name": "Boost"
+        },
+        {
+          "value": true,
+          "name": "Downward"
+        },
+        {
+          "value": "Normal",
+          "name": "Mode"
+        },
+        {
+          "value": 80.0,
+          "name": "Delay"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Scaffold",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "SafeWalk",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Old",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Teleport",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "BowFly",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Firion",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 10.0,
+          "name": "Delay (sec)"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "PingSpoof",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "AutoSword"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoTool",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Soup"
+        },
+        {
+          "value": true,
+          "name": "Potions"
+        },
+        {
+          "value": "300.0:400.0",
+          "name": "Initial Delay"
+        },
+        {
+          "value": "50.0:100.0",
+          "name": "Delay"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Refill",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 0.3,
+          "name": "Expansion"
+        },
+        {
+          "value": true,
+          "name": "Packet Aim"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "HitBoxes",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Background"
+        },
+        {
+          "value": false,
+          "name": "Chests"
+        },
+        {
+          "value": "Players",
+          "name": "Entities"
+        },
+        {
+          "value": "Distance",
+          "name": "Color"
+        },
+        {
+          "value": 1.0,
+          "name": "Opacity"
+        },
+        {
+          "value": 2.0,
+          "name": "Thickness"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Tracers",
+      "keyBind": 26
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Respawn",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Freecam",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 100.0,
+          "name": "Opacity"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Browser",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "iAmStone",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Headroll",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Scanner"
+        },
+        {
+          "value": true,
+          "name": "Edge Fade"
+        },
+        {
+          "value": true,
+          "name": "Rings"
+        },
+        {
+          "value": "Green",
+          "name": "Color"
+        },
+        {
+          "value": "Long",
+          "name": "Range"
+        },
+        {
+          "value": 100.0,
+          "name": "X"
+        },
+        {
+          "value": 10.0,
+          "name": "Y"
+        },
+        {
+          "value": 1.0,
+          "name": "Speed"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Radar",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Packet",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Criticals",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FastFall",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 4.0,
+          "name": "Distance"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Reach",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "NoVoid",
+          "name": "Mode"
+        },
+        {
+          "value": 5.0,
+          "name": "FallDistance"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "LagBack",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "HurtCam",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Rotate"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "InvMove",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "FastBow",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoNameTags",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 4.0,
+          "name": "Range"
+        },
+        {
+          "value": "8.0:18.0",
+          "name": "Attack Speed"
+        },
+        {
+          "value": "Players",
+          "name": "Entities"
+        },
+        {
+          "value": false,
+          "name": "AutoBlock"
+        },
+        {
+          "value": true,
+          "name": "AutoDisable"
+        },
+        {
+          "value": true,
+          "name": "Ray Trace"
+        },
+        {
+          "value": false,
+          "name": "NoSwing"
+        },
+        {
+          "value": true,
+          "name": "Target ESP"
+        },
+        {
+          "value": "Jello",
+          "name": "Theme"
+        },
+        {
+          "value": -1,
+          "name": "Target Color"
+        },
+        {
+          "value": "Simple",
+          "name": "Display"
+        },
+        {
+          "value": false,
+          "name": "Dead"
+        },
+        {
+          "value": false,
+          "name": "Invisibles"
+        },
+        {
+          "value": false,
+          "name": "Corpses"
+        },
+        {
+          "value": "Switch",
+          "name": "Mode"
+        },
+        {
+          "value": 0.0,
+          "name": "Fake Hit"
+        },
+        {
+          "value": 0.0,
+          "name": "Ticks Existed"
+        },
+        {
+          "value": 180.0,
+          "name": "FOV"
+        },
+        {
+          "value": 3.0,
+          "name": "Turn Speed"
+        },
+        {
+          "value": 1.0,
+          "name": "Cracksize"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "KillAura",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 10.0,
+          "name": "Health Cutoff"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoPot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 10.0,
+          "name": "Health Cutoff"
+        },
+        {
+          "value": 5.0,
+          "name": "Tick Delay"
+        },
+        {
+          "value": false,
+          "name": "Only Hotbar"
+        },
+        {
+          "value": true,
+          "name": "Spoof"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoSoup",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Distance",
+          "name": "Color"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "ItemESP",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "Food"
+        },
+        {
+          "value": true,
+          "name": "Golden Apple"
+        },
+        {
+          "value": true,
+          "name": "Golden Head"
+        },
+        {
+          "value": false,
+          "name": "When Attacking"
+        },
+        {
+          "value": 17.0,
+          "name": "Hunger Threshold"
+        },
+        {
+          "value": 17.0,
+          "name": "Health Threshold"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AutoEat",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "xTurtle",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Auto",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Jumper",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 25.0,
+          "name": "Half Hearts"
+        },
+        {
+          "value": 18.0,
+          "name": "Health Cutoff"
+        },
+        {
+          "value": 17.0,
+          "name": "Hunger Cutoff"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Regen",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Hypixel",
+          "name": "Mode"
+        },
+        {
+          "value": false,
+          "name": "Adventure Check"
+        },
+        {
+          "value": false,
+          "name": "Remove Bots"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AntiBot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "AirWalk",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Hypixel",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoSlow",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 1.3,
+          "name": "Size"
+        },
+        {
+          "value": true,
+          "name": "Items"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NameTags",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Friends Only"
+        },
+        {
+          "value": true,
+          "name": "Sounds"
+        },
+        {
+          "value": 50.0,
+          "name": "Width"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Waypoints",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Meme",
+          "name": "Mode"
+        },
+        {
+          "name": "Edit Messages"
+        },
+        {
+          "value": 3500.0,
+          "name": "Delay"
+        },
+        {
+          "value": false,
+          "name": "Global"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Speak",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": true,
+          "name": "AutoPlay"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Music",
+      "keyBind": 50
+    },
+    {
+      "settings": [
+        {
+          "value": "No Walls",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Chams",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 5.0,
+          "name": "Range"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Aimbot",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Hypixel",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoFall",
+      "keyBind": 49
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Omni"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Sprint",
+      "keyBind": 38
+    },
+    {
+      "settings": [
+        {
+          "value": "Hypixel",
+          "name": "Mode"
+        },
+        {
+          "value": 1.0,
+          "name": "Boost"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Speed",
+      "keyBind": 47
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Ghost",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 0.0,
+          "name": "Horizontal"
+        },
+        {
+          "value": 4.0,
+          "name": "Vertical"
+        },
+        {
+          "value": false,
+          "name": "H-Reverse"
+        },
+        {
+          "value": false,
+          "name": "V-Reverse"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Clip",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Bhop"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Jesus",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Xray",
+          "name": "Mode"
+        },
+        {
+          "value": true,
+          "name": "Cores"
+        },
+        {
+          "value": true,
+          "name": "Blocks"
+        },
+        {
+          "value": true,
+          "name": "Crates"
+        },
+        {
+          "value": 50.0,
+          "name": "Horizontal Range"
+        },
+        {
+          "value": 50.0,
+          "name": "Vertical Range"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Xray",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": 4.0,
+          "name": "Speed"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Nuker",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "NoFov",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Contain",
+          "name": "Display"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Cape",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "1.0:1.0",
+          "name": "Speed"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Timer",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Team",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Hypixel",
+          "name": "Mode"
+        },
+        {
+          "value": 0.5,
+          "name": "Speed"
+        },
+        {
+          "value": 15.0,
+          "name": "Blink Packets"
+        },
+        {
+          "value": 25.0,
+          "name": "Boost Ticks"
+        },
+        {
+          "value": 0.02,
+          "name": "DownSpeed"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Fly",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Vanilla",
+          "name": "Mode"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Phase",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Blink",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Derp",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Miley",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": "Old",
+          "name": "Mode"
+        },
+        {
+          "value": 1.5,
+          "name": "Height"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Step",
+      "keyBind": 21
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "WTap",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Zero",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Inv+",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "MLG",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "LSD",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "value": false,
+          "name": "Share Username"
+        },
+        {
+          "value": true,
+          "name": "Share Server"
+        },
+        {
+          "value": false,
+          "name": "Merge Channels"
+        },
+        {
+          "value": true,
+          "name": "Auto-switch Channels"
+        },
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "IRC",
+      "keyBind": 0
+    },
+    {
+      "settings": [
+        {
+          "name": "Keybind"
+        },
+        {
+          "value": false,
+          "name": "Hidden"
+        }
+      ],
+      "toggled": false,
+      "hidden": false,
+      "name": "Ice",
+      "keyBind": 0
+    },
+    {
+      "settings": [],
+      "toggled": false,
+      "hidden": false,
+      "name": "ZeroDay",
+      "keyBind": 0
+    }
+  ],
+  "settings": true,
+  "toggles": true
+}

@@ -1,26 +1,96 @@
 (() => {
   document.querySelectorAll('#year').forEach(node => { node.textContent = new Date().getFullYear(); });
 
-  const palettes = [
-    { name: 'turquoise', color: '#76d9d4' },
-    { name: 'ice', color: '#8ae3f3' },
-    { name: 'sea glass', color: '#a1f0e7' }
+  const themes = [
+    { id: 'turquoise', label: 'Original turquoise', swatch: '#76d9d4', background: '#071013' },
+    { id: 'midnight', label: 'Midnight blue', swatch: '#83baff', background: '#080f1d' },
+    { id: 'violet', label: 'Ultraviolet', swatch: '#c5a0ff', background: '#100c1b' },
+    { id: 'ember', label: 'Ember', swatch: '#ffad79', background: '#17100d' },
+    { id: 'sakura', label: 'Sakura', swatch: '#ffa9d1', background: '#170e17' },
+    { id: 'forest', label: 'Forest', swatch: '#9cdda5', background: '#0a140f' }
   ];
-  const accentButton = document.getElementById('accent-toggle');
-  let paletteIndex = 0;
-  try { paletteIndex = Math.max(0, palettes.findIndex(item => item.name === localStorage.getItem('sido-accent-teal'))); } catch {}
-  function setPalette() {
-    const palette = palettes[paletteIndex];
-    document.documentElement.style.setProperty('--lime', palette.color);
-    document.documentElement.style.setProperty('--accent', palette.color);
-    if (accentButton) accentButton.title = `Accent: ${palette.name}. Click to change`;
+  const themeButton = document.getElementById('theme-toggle');
+  if (themeButton) {
+    const control = themeButton.closest('.theme-control');
+    const menu = document.createElement('div');
+    menu.id = 'theme-menu';
+    menu.className = 'theme-menu';
+    menu.hidden = true;
+    menu.setAttribute('role', 'group');
+    menu.setAttribute('aria-label', 'Color themes');
+    const heading = document.createElement('p');
+    heading.className = 'theme-menu-heading';
+    heading.textContent = 'CHOOSE A THEME';
+    menu.append(heading);
+    const options = document.createElement('div');
+    options.className = 'theme-options';
+    for (const theme of themes) {
+      const option = document.createElement('button');
+      option.type = 'button';
+      option.className = 'theme-option';
+      option.dataset.themeChoice = theme.id;
+      const swatch = document.createElement('span');
+      swatch.className = 'theme-swatch';
+      swatch.style.background = `linear-gradient(135deg, ${theme.background} 45%, ${theme.swatch} 45%)`;
+      swatch.setAttribute('aria-hidden', 'true');
+      const label = document.createElement('span');
+      label.textContent = theme.label;
+      const check = document.createElement('span');
+      check.className = 'theme-check';
+      check.textContent = '✓';
+      check.setAttribute('aria-hidden', 'true');
+      option.append(swatch, label, check);
+      option.addEventListener('click', () => {
+        setTheme(theme.id);
+        closeMenu();
+        themeButton.focus();
+      });
+      options.append(option);
+    }
+    menu.append(options);
+    control.append(menu);
+    themeButton.setAttribute('aria-haspopup', 'true');
+    themeButton.setAttribute('aria-controls', 'theme-menu');
+
+    function setTheme(id) {
+      const theme = themes.find(item => item.id === id) || themes[0];
+      document.documentElement.dataset.theme = theme.id;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      meta?.setAttribute('content', theme.id === 'turquoise' ? meta.dataset.defaultColor || theme.background : theme.background);
+      themeButton.title = `Color theme: ${theme.label}`;
+      for (const option of options.children) {
+        option.setAttribute('aria-pressed', String(option.dataset.themeChoice === theme.id));
+      }
+      try { localStorage.setItem('sido-theme', theme.id); } catch {}
+    }
+    function closeMenu() {
+      menu.hidden = true;
+      themeButton.setAttribute('aria-expanded', 'false');
+    }
+    themeButton.addEventListener('click', () => {
+      menu.hidden = !menu.hidden;
+      themeButton.setAttribute('aria-expanded', String(!menu.hidden));
+      if (!menu.hidden) options.querySelector('[aria-pressed="true"]')?.focus();
+    });
+    menu.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+      const buttons = [...options.querySelectorAll('button')];
+      const index = buttons.indexOf(document.activeElement);
+      buttons[(index + (event.key === 'ArrowDown' ? 1 : -1) + buttons.length) % buttons.length].focus();
+      event.preventDefault();
+    });
+    document.addEventListener('pointerdown', event => {
+      if (!menu.hidden && !control.contains(event.target)) closeMenu();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !menu.hidden) {
+        closeMenu();
+        themeButton.focus();
+      }
+    });
+    setTheme(document.documentElement.dataset.theme);
+    closeMenu();
   }
-  setPalette();
-  accentButton?.addEventListener('click', () => {
-    paletteIndex = (paletteIndex + 1) % palettes.length;
-    setPalette();
-    try { localStorage.setItem('sido-accent-teal', palettes[paletteIndex].name); } catch {}
-  });
 
   const time = document.getElementById('clock-time');
   const date = document.getElementById('clock-date');

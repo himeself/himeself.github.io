@@ -1,0 +1,573 @@
+[
+  {
+    "name": "autoclicker",
+    "enabled": false,
+    "hidden": false,
+    "CPS": "8-12"
+  },
+  {
+    "name": "targetstrafe",
+    "enabled": true,
+    "hidden": false,
+    "Players": "true",
+    "Animals": "false",
+    "Monsters": "false",
+    "Invisibles": "false",
+    "Teams": "false",
+    "Range": "5.2",
+    "Distance": "3.0",
+    "Press Space only": "false"
+  },
+  {
+    "name": "esp",
+    "enabled": false,
+    "hidden": false,
+    "Players": "true",
+    "Animals": "true",
+    "Mobs": "false",
+    "Invisibles": "false",
+    "Passives": "true",
+    "Box": "true",
+    "Health": "true",
+    "Armor": "true",
+    "Filled": "false",
+    "Corner": "false",
+    "Thickness": "1.5",
+    "Color": "-1003089"
+  },
+  {
+    "name": "reach",
+    "enabled": false,
+    "hidden": false,
+    "Range": "3.1"
+  },
+  {
+    "name": "sprint",
+    "enabled": true,
+    "hidden": false
+  },
+  {
+    "name": "autotool",
+    "enabled": true,
+    "hidden": false,
+    "MouseCheck": "true"
+  },
+  {
+    "name": "vanishdetector",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "murdermystery",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "autosword",
+    "enabled": false,
+    "hidden": false,
+    "Delay": "100",
+    "Slot": "0",
+    "Inventory Only": "false"
+  },
+  {
+    "name": "aimassist",
+    "enabled": false,
+    "hidden": false,
+    "Range": "4.0",
+    "Players": "true",
+    "Animals": "false",
+    "Monsters": "false",
+    "Invisibles": "false"
+  },
+  {
+    "name": "hurt cam",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "timechanger",
+    "enabled": false,
+    "hidden": false,
+    "Time": "18400"
+  },
+  {
+    "name": "skeletonesp",
+    "enabled": false,
+    "hidden": false,
+    "VisibleOnly": "false",
+    "Width": "1.0"
+  },
+  {
+    "name": "mcf",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "penisesp",
+    "enabled": false,
+    "hidden": false,
+    "SelfLength": "0.8",
+    "FriendLength": "0.8",
+    "EnemyLength": "0.4",
+    "Uncircumcised": "false"
+  },
+  {
+    "name": "autoapple",
+    "enabled": false,
+    "hidden": false,
+    "Eat heads": "true",
+    "Eat apples": "true",
+    "Health": "10",
+    "Delay": "750"
+  },
+  {
+    "name": "fullbright",
+    "enabled": true,
+    "hidden": false
+  },
+  {
+    "name": "sneak",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "VANILLA"
+  },
+  {
+    "name": "antibot",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "HYPIXEL",
+    "Remove Bots": "false"
+  },
+  {
+    "name": "phase",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "Hypixel",
+    "Distance": "2.0",
+    "Vanilla Speed": "0.5",
+    "Vertical Speed": "0.5"
+  },
+  {
+    "name": "fastbow",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "tracers",
+    "enabled": false,
+    "hidden": true,
+    "Players": "true",
+    "Animals": "true",
+    "Mobs": "false",
+    "Invisibles": "false",
+    "Passives": "true",
+    "Width": "1.0"
+  },
+  {
+    "name": "antiaim",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "EXPERIMENTAL",
+    "Speed": "25",
+    "Killaura Protection": "true"
+  },
+  {
+    "name": "criticals",
+    "enabled": true,
+    "hidden": false,
+    "Mode": "HYPIXEL"
+  },
+  {
+    "name": "disabler",
+    "enabled": false,
+    "hidden": true,
+    "Mode": "FAITHFUL"
+  },
+  {
+    "name": "animation",
+    "enabled": true,
+    "hidden": false,
+    "Mode": "OLD",
+    "X": "0.0",
+    "Y": "0.0",
+    "Zoom": "0.0",
+    "Scale": "2.0"
+  },
+  {
+    "name": "chatbypass",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "jesus",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "VANILLA"
+  },
+  {
+    "name": "norotate",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "clickgui",
+    "enabled": false,
+    "hidden": true,
+    "MaterialUI": "false"
+  },
+  {
+    "name": "killaura",
+    "enabled": true,
+    "hidden": false,
+    "CPS": "19-20",
+    "Range": "4.2",
+    "Block Range": "7.0",
+    "Max Targets": "3",
+    "Switch Speed": "300",
+    "Players": "true",
+    "Animals": "false",
+    "Monsters": "false",
+    "Invisibles": "false",
+    "AutoBlock": "true",
+    "Dynamic": "true",
+    "Target ESP": "true",
+    "Target HUD": "true",
+    "Teams": "false",
+    "Sort Mode": "FOV",
+    "Mode": "MULTI",
+    "Dura": "false",
+    "MultiTargets": "3",
+    "MultiFOV": "75"
+  },
+  {
+    "name": "fast ladder",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "NORMAL"
+  },
+  {
+    "name": "detector",
+    "enabled": false,
+    "hidden": false,
+    "Autodisable": "true",
+    "Unblock": "true",
+    "Chat": "true",
+    "Strict": "true",
+    "CheatingWarning": "true",
+    "AutoNoU": "true"
+  },
+  {
+    "name": "nofall",
+    "enabled": true,
+    "hidden": false,
+    "Hypixel": "true"
+  },
+  {
+    "name": "speedmine",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "flight",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "HYPIXEL",
+    "Boost Mode": "DAMAGE",
+    "ViewBob": "true",
+    "Boost": "true",
+    "Extra Boost": "true",
+    "Fly Speed": "2.0"
+  },
+  {
+    "name": "antivoid",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "invcleaner",
+    "enabled": false,
+    "hidden": false,
+    "Delay": "150",
+    "Toggle": "true",
+    "Inventory Only": "true",
+    "Keep Tools": "true"
+  },
+  {
+    "name": "trajectories",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "regen",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "FAITHFUL",
+    "Speed": "25.0"
+  },
+  {
+    "name": "blink",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "noslowdown",
+    "enabled": false,
+    "hidden": false,
+    "Vanilla": "false",
+    "Items": "true",
+    "Sprint": "true",
+    "SoulSand": "true"
+  },
+  {
+    "name": "waypoints",
+    "enabled": false,
+    "hidden": false,
+    "Font": "true",
+    "WaypointFont": "Arial-0-16-true-true"
+  },
+  {
+    "name": "speed",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "HYPIXEL",
+    "Boost": "1.2"
+  },
+  {
+    "name": "longjump",
+    "enabled": false,
+    "hidden": false,
+    "Boost": "3.0",
+    "Mode": "HYPIXEL"
+  },
+  {
+    "name": "antifreeze",
+    "enabled": false,
+    "hidden": false,
+    "SafeTP": "true"
+  },
+  {
+    "name": "autoarmor",
+    "enabled": true,
+    "hidden": false,
+    "Drop": "true",
+    "Delay": "250",
+    "Inventory Only": "false"
+  },
+  {
+    "name": "automatchjoin",
+    "enabled": false,
+    "hidden": false,
+    "Type": "Insane",
+    "Auto Detect": "true",
+    "Teams only mode": "true",
+    "Delay": "3000"
+  },
+  {
+    "name": "unstuck",
+    "enabled": false,
+    "hidden": false,
+    "Delay": "500",
+    "Automated": "true"
+  },
+  {
+    "name": "offscreenesp",
+    "enabled": false,
+    "hidden": false,
+    "Size": "10.0",
+    "Radius": "45",
+    "Fade": "false",
+    "Players": "true",
+    "Animals": "true",
+    "Mobs": "false",
+    "Invisibles": "false",
+    "Passives": "true"
+  },
+  {
+    "name": "autoheal",
+    "enabled": false,
+    "hidden": false,
+    "Soups": "false",
+    "Potions": "true",
+    "Jump": "false",
+    "Regen Pots": "true",
+    "Speed Pots": "true",
+    "Health": "10",
+    "Delay": "5"
+  },
+  {
+    "name": "gay",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "XD"
+  },
+  {
+    "name": "copsncrims",
+    "enabled": false,
+    "hidden": false,
+    "Delay": "300",
+    "Target ESP": "true"
+  },
+  {
+    "name": "chams",
+    "enabled": false,
+    "hidden": false,
+    "Visible": "-65536",
+    "Hidden": "-65281",
+    "Visible Friend": "-13618945",
+    "Hidden Friend": "-57248",
+    "Players": "true",
+    "Animals": "true",
+    "Mobs": "false",
+    "Invisibles": "false",
+    "Passives": "true",
+    "ShowArmor": "true",
+    "Colored": "true",
+    "Hands": "false",
+    "Raindow": "false"
+  },
+  {
+    "name": "chestesp",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "freecam",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "autogg",
+    "enabled": false,
+    "hidden": false
+  },
+  {
+    "name": "invwalk",
+    "enabled": true,
+    "hidden": false
+  },
+  {
+    "name": "spammer",
+    "enabled": false,
+    "hidden": false,
+    "Delay": "1.0"
+  },
+  {
+    "name": "fastuse",
+    "enabled": false,
+    "hidden": false,
+    "Speed": "10.0"
+  },
+  {
+    "name": "nametags",
+    "enabled": false,
+    "hidden": false,
+    "Players": "true",
+    "Animals": "true",
+    "Mobs": "false",
+    "Invisibles": "false",
+    "Passives": "true",
+    "Health": "true",
+    "Armor": "true",
+    "Distance": "true",
+    "Potions": "true",
+    "StripColorCodes": "false",
+    "Color": "-1003089",
+    "BackdropMode": "BOTH",
+    "Font": "true",
+    "NameFont": "Arial-0-16-true-true"
+  },
+  {
+    "name": "velocity",
+    "enabled": true,
+    "hidden": false,
+    "Horizontal": "0",
+    "Vertical": "0",
+    "Mode": "NORMAL"
+  },
+  {
+    "name": "cheststealer",
+    "enabled": true,
+    "hidden": false,
+    "Delay": "100",
+    "ChestAura": "false",
+    "AuraRange": "4.0"
+  },
+  {
+    "name": "crosshair",
+    "enabled": false,
+    "hidden": true,
+    "Dynamic": "true",
+    "Width": "1.0",
+    "Gap": "3.0",
+    "Length": "7.0",
+    "DynamicGap": "1.5",
+    "Color": "-65536",
+    "Rainbow": "false",
+    "Static Rainbow": "false"
+  },
+  {
+    "name": "scaffold",
+    "enabled": false,
+    "hidden": false,
+    "Mode": "NCP",
+    "Switch": "true",
+    "Hypixel": "true",
+    "Tower": "true",
+    "KeepY": "true"
+  },
+  {
+    "name": "hud",
+    "enabled": true,
+    "hidden": true,
+    "Color": "-13618945",
+    "Notifications": "true",
+    "Tab GUI": "true",
+    "XYZ": "true",
+    "FPS": "true",
+    "Ping": "true",
+    "Armor": "true",
+    "Healing Potions": "true",
+    "Background": "true",
+    "Animations": "true",
+    "Font": "true",
+    "Case Mode": "NORMAL",
+    "Color Mode": "RANDOM",
+    "Border Mode": "RIGHT",
+    "BackgroundAlpha": "75",
+    "BorderWidth": "2.0",
+    "HudFont": "Arial-0-18-true-true"
+  },
+  {
+    "name": "blinklag",
+    "enabled": false,
+    "hidden": false,
+    "Delay": "5"
+  },
+  {
+    "name": "bowaimbot",
+    "enabled": false,
+    "hidden": false,
+    "Players": "true",
+    "Animals": "false",
+    "Mobs": "false",
+    "Passives": "false",
+    "Invisibles": "false",
+    "SortMode": "FOV",
+    "Range": "70.0"
+  },
+  {
+    "name": "step",
+    "enabled": false,
+    "hidden": false,
+    "Height": "1.0",
+    "Delay": "300",
+    "Smooth": "true",
+    "Mode": "VANILLA"
+  },
+  {
+    "name": "cape",
+    "enabled": true,
+    "hidden": true
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "unsafe-functions": {
+    "state": false
+  },
+  "hud.lua": {
+    "state": true
+  },
+  "invhelper.lua": {
+    "state": true
+  },
+  "keys.lua": {
+    "state": true
+  },
+  "particle.lua": {
+    "state": true
+  },
+  "trail.lua": {
+    "state": true
+  },
+  "wd_flight_old.lua": {
+    "state": true
+  },
+  "wd_killaura.lua": {
+    "state": true
+  },
+  "wd_scaffold.lua": {
+    "state": true
+  },
+  "wd_speed_old.lua": {
+    "state": true
+  },
+  "zavg.lua": {
+    "state": true
+  }
+}

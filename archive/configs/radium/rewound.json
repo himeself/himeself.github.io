@@ -1,0 +1,579 @@
+{
+  "Modules": {
+    "Sprint": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Omni": true
+      }
+    },
+    "Speed": {
+      "toggled": false,
+      "key": 19,
+      "hidden": false,
+      "Properties": {
+        "Mode": "WATCHDOGE",
+        "Friction Mode": "NCP",
+        "Glide": false,
+        "Custom Speed": 0.5,
+        "Jump On Ground": false,
+        "Damage Boost": false,
+        "Timer": true,
+        "OnGround Timer": 1.3
+      }
+    },
+    "No Slowdown": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "NCP": true
+      }
+    },
+    "Flight": {
+      "toggled": false,
+      "key": 33,
+      "hidden": false,
+      "Properties": {
+        "Mode": "MOTION",
+        "View Bobbing": true,
+        "Pearl Exploit": false,
+        "Toggle Aura": true,
+        "Timer": true,
+        "Speed": 2.5
+      }
+    },
+    "Step": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Less Packets": true
+      }
+    },
+    "Long Jump": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "WATCHDOG",
+        "Wait": true,
+        "Boost": 0.5,
+        "Consistency": 0.5,
+        "Timer": 1.3
+      }
+    },
+    "Anti Fall": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "PACKET",
+        "Distance": 5.0
+      }
+    },
+    "Jesus": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "Scaffold": {
+      "toggled": false,
+      "key": 47,
+      "hidden": false,
+      "Properties": {
+        "Watchdog": true,
+        "Swing": true,
+        "Keep Y": true,
+        "Safe Walk": false,
+        "Tower": true,
+        "Block Count": true,
+        "Bar Color": "ffff0000",
+        "Delay Ticks": 1.0,
+        "Override Slot": 9.0
+      }
+    },
+    "Kill Aura": {
+      "toggled": false,
+      "key": 48,
+      "hidden": false,
+      "Properties": {
+        "Mode": "PRIORITY",
+        "Sorting Method": "HEALTH",
+        "Attack Method": "POST",
+        "Dura": false,
+        "Min APS": 20.0,
+        "Max APS": 18.0,
+        "Range": 4.3,
+        "Wall Range": 2.0,
+        "Autoblock": true,
+        "Block Range": 8.0,
+        "Checks": [
+          "ALIVE",
+          "FOV",
+          "ROTATION",
+          "RAYTRACE"
+        ],
+        "Max Angle Step": 45.0,
+        "Scan Degrees": 201.25,
+        "Scan Circle": false,
+        "Lock View": false,
+        "Keep Sprint": true,
+        "Force Update": false,
+        "Targets": [
+          "PLAYERS",
+          "TEAMMATES",
+          "FRIENDS",
+          "INVISIBLES",
+          "MOBS",
+          "ANIMALS"
+        ]
+      }
+    },
+    "Velocity": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Horizontal": 0.0,
+        "Vertical": 0.0
+      }
+    },
+    "Criticals": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "WATCHDOG",
+        "Delay": 490.0
+      }
+    },
+    "Reach": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Reach": 3.5
+      }
+    },
+    "Hit Box Expand": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Expand Multiplier": 2.0
+      }
+    },
+    "Auto Clicker": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Min APS": 9.0,
+        "Max APS": 12.0,
+        "Right Click": false
+      }
+    },
+    "Auto Potion": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Potions": true,
+        "Heads": true,
+        "Force Jump": true,
+        "Health": 6.0,
+        "Slot": 7.0,
+        "Delay": 400.0,
+        "Dist Check": true,
+        "Min Player Dist": 1.0
+      }
+    },
+    "Regen": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Packets": 10.0
+      }
+    },
+    "Target Strafe": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Hold Space": true,
+        "Target Mode": "AUTO",
+        "Target Range": 8.0,
+        "Mode": "FOLLOW",
+        "Radius": 2.0,
+        "Adapt Speed": true,
+        "Render": true,
+        "Points": 12.0,
+        "Active": "8000ff00",
+        "Dormant": "20ffffff",
+        "Invalid": "20ff0000"
+      }
+    },
+    "Anti Bot": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "WATCHDOG"
+      }
+    },
+    "HUD": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "CFont": true,
+        "Watermark": true,
+        "Watermark Text": "R§R§Fadium v1.4.0",
+        "W-Color Mode": "FADE",
+        "W-Color": "ffff80ab",
+        "W-Color-2": "ff1976d2",
+        "W-Fade Speed": 1.0,
+        "ArrayList": true,
+        "ArrayList Pos": "TOP",
+        "A-Sort Mode": "LENGTH",
+        "A-Color Mode": "FADE",
+        "A-Fade Speed": 1.0,
+        "Background": true,
+        "Line": true,
+        "Outline": true,
+        "A-Color": "ff1976d2",
+        "A-Color-2": "ff1976d2",
+        "Notifications": true,
+        "BPS": true,
+        "Coords": false,
+        "FPS": true,
+        "Potions": true
+      }
+    },
+    "Full Bright": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "POTION"
+      }
+    },
+    "Chest ESP": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "BOX",
+        "Visible": "ffba68c8",
+        "Occluded": "977c7cff",
+        "Visible Flat": false,
+        "Occluded Flat": true,
+        "Outline": false,
+        "Color": "7c7cff"
+      }
+    },
+    "Chams": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Hurt Effect": true,
+        "Hurt Style": "NEW",
+        "Hurt Color": "ffba68c8",
+        "Hands": true,
+        "Hands Col": "ff6071bf",
+        "Occluded Flat": true,
+        "Visible Flat": true,
+        "Tex Occluded": false,
+        "Tex Visible": false,
+        "V-Color Mode": "COLOR",
+        "O-Color Mode": "PULSING",
+        "Visible Alpha": 1.0,
+        "Occluded Alpha": 0.4,
+        "V-Color": "ff002996",
+        "O-Color": "ff00ff46",
+        "V-Color-2": "fff44336",
+        "O-Color-2": "ff00ff46"
+      }
+    },
+    "ESP": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Targets": [
+          "PLAYERS",
+          "TEAMMATES",
+          "FRIENDS",
+          "INVISIBLES",
+          "SELF"
+        ],
+        "Tags": true,
+        "Tags Color": "ffffffff",
+        "Tags Rect": true,
+        "2D ESP": true,
+        "Box": true,
+        "Box Color": "ff74c3ff",
+        "Armor Bar": true,
+        "Armor Col": "ff00ffff",
+        "HP Bar": true,
+        "Absorption": "ffdd00ff",
+        "Pulsing HP": true,
+        "HP Color Mode": "SOLID",
+        "HP Color": "ff00ff59",
+        "HP End": "fff44336",
+        "Skeletons": true,
+        "Skeleton Width": 0.5,
+        "Skeleton": "ff74c3ff"
+      }
+    },
+    "Animations": {
+      "toggled": true,
+      "key": 0,
+      "hidden": true,
+      "Properties": {
+        "Mode": "LUL",
+        "Equip Prog": true,
+        "E-Prog Multiplier": 2.0,
+        "Item Scale": 0.7,
+        "Swing Duration": 1.0,
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "Better Chat": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "World Color": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Light Map": "ffff8080"
+      }
+    },
+    "Camera": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Hurt Shake": true,
+        "View Clip": true
+      }
+    },
+    "Indicators": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Pulsing": true,
+        "Color": "fff44336",
+        "Color-2": "ff000000",
+        "Radius": 100.0,
+        "Outline": false,
+        "Fade Out": true,
+        "Scale Up": true,
+        "Size": 6.0,
+        "Stretch": 1.5,
+        "Shape": "EQUILATERAL"
+      }
+    },
+    "Block Outline": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Outline": "ffba68c8"
+      }
+    },
+    "Crosshair": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Gap": 1.0,
+        "Length": 3.0,
+        "Width": 1.0,
+        "T Shape": false,
+        "Dot": false,
+        "Dynamic": true,
+        "Outline": true,
+        "Outline Width": 0.5,
+        "Color": "ff1976d2"
+      }
+    },
+    "Hitmarkers": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Hit Color": "ffffffff",
+        "Kill Color": "ffff0000",
+        "X Offset": 2.0,
+        "Length": 4.0,
+        "Thickness": 1.0,
+        "Sounds": true,
+        "Volume": 100.0,
+        "Sound Type": "SKEET"
+      }
+    },
+    "Target HUD": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Color Mode": "COLOR",
+        "Pulsing": true,
+        "Color": "ffffffff",
+        "Second Color": "ffffffff",
+        "Opacity": 100.0
+      }
+    },
+    "More Particles": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Multiplier": 2.0
+      }
+    },
+    "Damage Particles": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "Enchant Glint": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Item Glint": "fff44336",
+        "Armor Glint": "fff44336"
+      }
+    },
+    "No Scoreboard": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "Inventory Move": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Cancel": false
+      }
+    },
+    "Memory Fix": {
+      "toggled": true,
+      "key": 0,
+      "hidden": true
+    },
+    "Time Changer": {
+      "toggled": true,
+      "key": 0,
+      "hidden": true,
+      "Properties": {
+        "World Time": "MORNING"
+      }
+    },
+    "Chest Stealer": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Click Delay": 150.0,
+        "Close Delay": 150.0,
+        "Aura": false,
+        "Name Check": true,
+        "Archery": false
+      }
+    },
+    "Auto Hypixel": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "On Flag": true,
+        "On Respawn": true,
+        "Auto Join": true
+      }
+    },
+    "Hacker Detector": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "VL To Alert": 20.0,
+        "Checks": [
+          "NO_SLOW",
+          "OMNI_SPRINT"
+        ]
+      }
+    },
+    "Chat Bypass": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "INVIS"
+      }
+    },
+    "Auto Bow": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "Killsults": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "No Rotate": {
+      "toggled": false,
+      "key": 0,
+      "hidden": false
+    },
+    "Auto Tool": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Auto Sword": true
+      }
+    },
+    "Inventory Manager": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Modules": [
+          "AUTO_ARMOR",
+          "CLEANER"
+        ],
+        "Click Delay": 150.0,
+        "Archery": false,
+        "Sort Hotbar": true,
+        "Sort Tools": false,
+        "Spoof": true
+      }
+    },
+    "No Fall": {
+      "toggled": true,
+      "key": 0,
+      "hidden": false,
+      "Properties": {
+        "Mode": "WATCHDOG"
+      }
+    }
+  },
+  "GUI": {
+    "GUI Color": "ba68c8"
+  }
+}

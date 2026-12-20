@@ -2,8 +2,8 @@
   document.querySelectorAll('#year').forEach(node => { node.textContent = new Date().getFullYear(); });
 
   const themes = [
-    { id: 'turquoise', label: 'Original turquoise', swatch: '#76d9d4', background: '#071013' },
     { id: 'midnight', label: 'Midnight blue', swatch: '#83baff', background: '#080f1d' },
+    { id: 'turquoise', label: 'Turquoise', swatch: '#76d9d4', background: '#071013' },
     { id: 'violet', label: 'Ultraviolet', swatch: '#c5a0ff', background: '#100c1b' },
     { id: 'ember', label: 'Ember', swatch: '#ffad79', background: '#17100d' },
     { id: 'sakura', label: 'Sakura', swatch: '#ffa9d1', background: '#170e17' },

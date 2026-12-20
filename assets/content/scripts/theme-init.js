@@ -5,7 +5,7 @@
   };
   let saved;
   try { saved = localStorage.getItem('sido-theme'); } catch {}
-  const theme = Object.hasOwn(backgrounds, saved) ? saved : 'turquoise';
+  const theme = Object.hasOwn(backgrounds, saved) ? saved : 'midnight';
   document.documentElement.dataset.theme = theme;
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) {

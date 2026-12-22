@@ -1,0 +1,21 @@
+.packs-page .page-hero{max-width:780px}
+.packs-page .page-hero p:last-child{max-width:610px}
+.pack-jump{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 58px}
+.pack-jump a{border:1px solid var(--line-strong);background:var(--surface);color:var(--text);border-radius:999px;padding:12px 18px;font-size:13px;font-weight:700}
+.pack-jump a:hover{border-color:var(--accent);color:var(--accent)}
+.pack-section{margin:0 0 82px;scroll-margin-top:28px}
+.pack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}
+.pack-card{display:flex;align-items:center;gap:20px;min-width:0;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.pack-art{display:grid;place-items:center;flex:none;width:100px;height:100px;overflow:hidden;border-radius:12px;background:var(--surface2);color:var(--accent);font-size:48px}
+.pack-art img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.pack-info{min-width:0;display:flex;align-items:flex-start;flex-direction:column}
+.pack-type{font-size:10px;font-weight:700;letter-spacing:.15em;color:var(--accent)}
+.pack-info h3{font:600 19px/1.2 var(--display);letter-spacing:-.03em;margin:8px 0 5px;overflow-wrap:anywhere}
+.pack-info p{font-size:11px;color:var(--muted);margin:0 0 13px}
+.pack-info .button{padding:10px 14px;font-size:11px;gap:12px}
+@media(max-width:1120px){.pack-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.pack-grid{grid-template-columns:1fr}.pack-card{padding:16px}.pack-art{width:84px;height:84px}.pack-section{margin-bottom:65px}}
+#shaders .pack-art{width:120px}
+.shader-credits{color:var(--muted);font-size:11px;line-height:1.7;margin:18px 0 0}
+.shader-credits a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){#shaders .pack-art{width:100px}}

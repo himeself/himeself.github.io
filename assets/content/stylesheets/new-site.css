@@ -221,3 +221,13 @@ body::before{background:radial-gradient(ellipse at 50% 10%,#33868026,transparent
 .brand-mark{font-size:18px;width:17px;height:18px;line-height:1}
 
 /* Cache revision: theme rollout 2 */
+
+/* Configs feature uses the archive layout with its own art. */
+.configs-feature{margin-top:34px}
+.configs-feature .configs-art{background:#17142d url('../images/room.webp') center / cover no-repeat;filter:none}
+.configs-feature .configs-art::after{background:linear-gradient(0deg,#090b20a8,transparent 40%)}
+
+/* Resource packs feature shares the archive panel layout. */
+.packs-feature{margin-top:34px}
+.packs-feature .packs-art{background:#10232e url('../images/city.gif') center / cover no-repeat;filter:none}
+.packs-feature .packs-art::after{background:linear-gradient(0deg,#060c18b8,transparent 42%)}

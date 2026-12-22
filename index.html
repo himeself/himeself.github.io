@@ -4,14 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071013">
-  <meta name="description" content="former small man Love Is Here to Stay &quot;Your time is limited, so don't waste it living someone else's life.&quot;">
+  <meta name="description" content="former small man">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://realsido.com/">
+  <meta property="og:image" content="https://realsido.com/assets/content/images/crescent-preview.jpg">
+  <meta property="og:image:alt" content="A turquoise and purple crescent moon on a dark background">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://realsido.com/assets/content/images/crescent-preview.jpg">
+  <meta name="twitter:description" content="former small man">
   <meta property="og:title" content="sido.lol">
-  <meta property="og:description" content="former small man Love Is Here to Stay &quot;Your time is limited, so don't waste it living someone else's life.&quot;">
+  <meta property="og:description" content="former small man">
   <title>sido.lol</title>
   <link rel="icon" href="assets/content/images/crescent-icon.png">
   <script src="assets/content/scripts/theme-init.js?v=midnight-default-1"></script>
-  <link rel="stylesheet" href="assets/content/stylesheets/new-site.css?v=52d4490804">
+  <link rel="stylesheet" href="assets/content/stylesheets/new-site.css?v=packs-feature-1">
   <link rel="stylesheet" href="assets/content/stylesheets/themes.css?v=d9c85a789e">
+  <link rel="stylesheet" href="assets/content/stylesheets/collections.css?v=9">
   <script src="assets/content/scripts/new-site.js?v=midnight-first-1" defer></script>
   <script src="assets/content/scripts/presence.js?v=5f120225b7" defer></script>
 </head>
@@ -19,7 +27,7 @@
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Sid home"><span class="brand-mark">⏾</span><span>sido<span class="brand-dot">.</span>lol</span></a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a><a href="#explore">Explore</a><a href="old-clients.html">Downloads</a><a href="configs.html">Configs</a><a href="#journal">Journal</a><a href="contact.html">Contact</a><a class="secret-contact" href="secret-contact.html">Secret Contact</a>
+      <a class="active" href="#home">Home</a><a href="#explore">Explore</a><a href="old-clients.html">Downloads</a><a href="configs.html">Configs</a><a href="resource-packs.html">Packs</a><a href="#journal">Journal</a><a href="contact.html">Contact</a><a class="secret-contact" href="secret-contact.html">Secret Contact</a>
     </nav>
     <div class="theme-control"><button class="accent-toggle theme-toggle" id="theme-toggle" type="button" aria-label="Choose color theme" aria-expanded="false">✧ <span>COLOR</span></button></div>
   </header>
@@ -53,14 +61,28 @@
       <div class="section-heading"><div><h2 id="explore-title">Pick a direction<span class="accent">.</span></h2></div></div>
       <div class="feature-grid">
         <a class="feature-card feature-archive" href="#archive" aria-label="Jump to the archive feature below"><div class="feature-top"><span class="card-number">COLLECTION</span></div><div class="feature-icon">✦</div><div><h3>Old clients</h3><p>A growing shelf of Minecraft clients, downloads, and setup notes.</p><span class="card-link">See archive below <span aria-hidden="true">↘</span></span></div></a>
-        <a class="feature-card feature-configs" href="configs.html"><div class="feature-top"><span class="card-number">SETUPS</span></div><div class="feature-icon">⌘</div><div><h3>Configs & scripts</h3><p>Browse setups by client and server, with downloads as they arrive.</p><span class="card-link">View the library <span aria-hidden="true">↗</span></span></div></a>
-        <a class="feature-card feature-journal" href="#journal"><div class="feature-top"><span class="card-number">WRITING</span></div><div class="feature-icon">✎</div><div><h3>The journal</h3><p>Small posts, old internet memories, and whatever else sticks.</p><span class="card-link">Read a little <span aria-hidden="true">↗</span></span></div></a>
+        <a class="feature-card feature-configs" href="#setups"><div class="feature-top"><span class="card-number">SETUPS</span></div><div class="feature-icon">⌘</div><div><h3>Configs & scripts</h3><p>Browse setups by client and server, with downloads as they arrive.</p><span class="card-link">See setups below <span aria-hidden="true">↘</span></span></div></a>
+        <a class="feature-card feature-packs" href="#packs" aria-label="Jump to the resource packs and shaders feature below"><div class="feature-top"><span class="card-number">PACKS &amp; SHADERS</span></div><div class="feature-icon">◈</div><div><h3>Resource packs</h3><p>Textures, sounds, and shaders from my Minecraft folder.</p><span class="card-link">See packs below <span aria-hidden="true">↘</span></span></div></a>
         <a class="feature-card feature-contact" href="contact.html"><div class="feature-top"><span class="card-number">CONNECT</span></div><div class="feature-icon">◌</div><div><h3>Say hello</h3><p>Find me elsewhere on the internet. Good conversations welcome.</p><span class="card-link">Find my links <span aria-hidden="true">↗</span></span></div></a>
       </div>
     </section>
 
-    <section class="section archive-feature shell" id="archive" aria-labelledby="archive-title"><div class="archive-copy"><p class="eyebrow">FROM THE ARCHIVE / MINECRAFT</p><h2 id="archive-title">A bit of internet<br><em>history,</em> saved.</h2><p>Client names you might remember, versions you might have forgotten. The archive puts the old releases and their setup notes in one place.</p><a class="button button-light" href="old-clients.html">Open the archive <span aria-hidden="true">↗</span></a></div><div class="archive-art" aria-label="Pixel art forest from the original site"><span class="art-caption">SAVED FROM THE SCROLL / 001</span></div></section>
-
+    <section class="collection-showcase shell" aria-label="Featured collections">
+      <div class="collection-grid">
+        <article class="collection-card" id="archive">
+          <div class="collection-card-image collection-card-image--clients"><div class="client-preview"><img src="assets/content/images/sigma-jello-cover.png" alt="Jello for Sigma client menu" loading="lazy"></div></div>
+          <div class="collection-card-body"><p class="collection-kicker">THE ARCHIVE / MINECRAFT</p><h2>Old clients</h2><p>Old Minecraft clients, downloads, and the notes to get them running.</p><div class="collection-tags"><span>Clients</span><span>Downloads</span></div><a class="collection-button" href="old-clients.html">Open archive <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="collection-card" id="setups">
+          <div class="collection-card-image collection-card-image--files" aria-label="Preview of the config and script files"><div class="file-preview"><div class="file-preview-bar"><span></span><span></span><span></span><strong>CLIENT SETUP</strong></div><div class="file-preview-row"><b>{ }</b><span>rewound.json</span><small>CONFIG</small></div><div class="file-preview-row"><b>&lt;/&gt;</b><span>hud.lua</span><small>SCRIPT</small></div><div class="file-preview-row"><b>&lt;/&gt;</b><span>wd_scaffold.lua</span><small>SCRIPT</small></div></div></div>
+          <div class="collection-card-body"><p class="collection-kicker">THE LIBRARY / MINECRAFT</p><h2>Configs &amp; scripts</h2><p>Setups organized by client, with configs and scripts ready to browse.</p><div class="collection-tags"><span>Configs</span><span>Scripts</span></div><a class="collection-button" href="configs.html">Browse setups <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="collection-card" id="packs">
+          <div class="collection-card-image collection-card-image--packs" aria-label="Resource pack artwork"><div class="pack-preview"><img src="assets/content/images/pack-icons/synthwave-256x.png" alt="Synthwave resource pack icon" loading="lazy"><img src="assets/content/images/pack-icons/sid-lol-16x.png" alt="Sid.lol resource pack icon" loading="lazy"><img src="assets/content/images/pack-icons/stardust-256x.png" alt="Stardust resource pack icon" loading="lazy"></div></div>
+          <div class="collection-card-body"><p class="collection-kicker">THE FOLDER / MINECRAFT</p><h2>Packs &amp; shaders</h2><p>Textures, sound packs, and shaders for a different look and feel.</p><div class="collection-tags"><span>Resource packs</span><span>Shaders</span></div><a class="collection-button" href="resource-packs.html">Browse packs <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
     <section class="section shell" id="journal" aria-labelledby="journal-title">
       <div class="section-heading"><div><h2 id="journal-title">Recent notes<span class="accent">.</span></h2></div></div>
       <a class="journal-card" href="article/2025-01-03_PLACEHOLDER.html"><div class="journal-image"><img src="assets/content/images/sigma-journal.png" alt="Green frog face on a blue background" width="160" height="160" loading="lazy" style="object-fit:contain;image-rendering:pixelated;background:var(--surface2)"></div><div class="journal-copy"><p class="eyebrow">ARCHIVE NOTE <span> / </span> MAY 18, 2019</p><h3>How the Sigma Client Changed This Community</h3><p>From Sigma 4.11 to Jello Client.</p><span class="card-link">Read entry <span aria-hidden="true">↗</span></span></div><span class="journal-arrow" aria-hidden="true">↗</span></a>

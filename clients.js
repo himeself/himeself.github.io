@@ -180,7 +180,10 @@ const archivedClients = [
                 instructionsLink.href = helpUrl;
                 instructionsLink.textContent = client.instructionsLinkText || 'More information ↗';
             }
-            else instructionsLink.removeAttribute('href');
+            else {
+                instructionsLink.removeAttribute('href');
+                instructionsLink.textContent = '';
+            }
             instructionsDialog.showModal();
         });
         actions.prepend(instructions);

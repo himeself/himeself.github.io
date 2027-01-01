@@ -8,11 +8,12 @@ if not exist "%~dp0run-site.ps1" (
     exit /b 1
 )
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0run-site.ps1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0run-site.ps1" %*
 if errorlevel 1 (
     echo.
     echo The website server stopped with an error.
     pause
+    exit /b 1
 )
 
 endlocal

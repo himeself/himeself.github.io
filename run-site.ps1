@@ -1,22 +1,35 @@
+param(
+    [ValidateRange(1, 65535)]
+    [int]$Port = 8081,
+    [switch]$NoBrowser
+)
+
+$ErrorActionPreference = 'Stop'
+$siteUrl = "http://localhost:$Port/"
 $siteRoot = (Resolve-Path $PSScriptRoot).Path
 $listener = New-Object System.Net.HttpListener
-$listener.Prefixes.Add('http://localhost:8081/')
+$listener.Prefixes.Add($siteUrl)
 
 try {
     $listener.Start()
 } catch {
-    Write-Host 'Could not start the local site server. Port 8081 may already be in use.' -ForegroundColor Red
+    Write-Host "Could not start Sido on port $Port. Try run-site.bat -Port 8082." -ForegroundColor Red
     Write-Host $_.Exception.Message
     exit 1
 }
 
-Write-Host 'Serving the site at http://localhost:8081/' -ForegroundColor Green
+Write-Host "Serving Sido at $siteUrl" -ForegroundColor Green
 Write-Host 'Keep this window open. Press Ctrl+C to stop the server.'
-Start-Process 'http://localhost:8081/'
+if (-not $NoBrowser) {
+    try { Start-Process $siteUrl }
+    catch { Write-Warning "Open $siteUrl in your browser." }
+}
 
 $rootPrefix = $siteRoot.TrimEnd('\') + '\'
 
 $types = @{
+    '.zip' = 'application/zip'
+    '.lua' = 'text/plain; charset=utf-8'
     '.html' = 'text/html; charset=utf-8'
     '.css' = 'text/css; charset=utf-8'
     '.js' = 'application/javascript; charset=utf-8'
@@ -39,15 +52,23 @@ $types = @{
 
 try {
     while ($listener.IsListening) {
-        $context = $listener.GetContext()
+        $pending = $listener.GetContextAsync()
+        while (-not $pending.IsCompleted) { Start-Sleep -Milliseconds 20 }
+        $context = $pending.GetAwaiter().GetResult()
+        $context.Response.AddHeader('Cache-Control', 'no-store')
         $relative = [Uri]::UnescapeDataString($context.Request.Url.AbsolutePath.TrimStart('/'))
 
         if ([string]::IsNullOrWhiteSpace($relative)) {
             $relative = 'index.html'
         }
 
-        $candidate = Join-Path $siteRoot ($relative -replace '/', '\')
-        $filePath = [IO.Path]::GetFullPath($candidate)
+        try {
+            $filePath = [IO.Path]::GetFullPath([IO.Path]::Combine($siteRoot, $relative))
+        } catch {
+            $context.Response.StatusCode = 400
+            $context.Response.Close()
+            continue
+        }
 
         if (-not $filePath.StartsWith($rootPrefix, [StringComparison]::OrdinalIgnoreCase)) {
             $context.Response.StatusCode = 403
@@ -56,19 +77,28 @@ try {
         }
 
         if (Test-Path -LiteralPath $filePath -PathType Container) {
+            if (-not $context.Request.Url.AbsolutePath.EndsWith('/')) {
+                $context.Response.Redirect($siteUrl + $context.Request.Url.AbsolutePath.TrimStart('/') + '/' + $context.Request.Url.Query)
+                $context.Response.Close()
+                continue
+            }
             $filePath = Join-Path $filePath 'index.html'
         }
 
+        $status = 200
         if (-not (Test-Path -LiteralPath $filePath -PathType Leaf)) {
-            $context.Response.StatusCode = 404
-            $context.Response.Close()
-            continue
+            $status = 404
+            $filePath = Join-Path $siteRoot '404.html'
         }
 
         $extension = [IO.Path]::GetExtension($filePath).ToLowerInvariant()
 
         if ($types.ContainsKey($extension)) {
             $context.Response.ContentType = $types[$extension]
+        }
+
+        else {
+            $context.Response.ContentType = 'application/octet-stream'
         }
 
         $file = $null
@@ -78,9 +108,9 @@ try {
             $start = [long]0
             $end = $length - 1
             $context.Response.AddHeader('Accept-Ranges', 'bytes')
-            $context.Response.StatusCode = 200
+            $context.Response.StatusCode = $status
             $range = $context.Request.Headers['Range']
-            if ($range) {
+            if ($status -eq 200 -and $range) {
                 $valid = $false
                 if ($length -gt 0 -and $range -match '^bytes=(\d*)-(\d*)$') {
                     $first = $Matches[1]

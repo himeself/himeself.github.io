@@ -44,5 +44,7 @@ const configLibrary = {
   ],
   'exhibition': [],
   'tenacity': [],
-  'rise-7': []
+  'rise-7': [
+    { server: 'General', type: 'Script', name: 'Sigma 5 Jello Theme UI', url: 'archive/configs/rise-7/Sigma%205%20Jello%20Theme%20Ui1.js' }
+  ]
 };

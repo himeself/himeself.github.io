@@ -22,6 +22,8 @@
   <link rel="stylesheet" href="assets/content/stylesheets/collections.css?v=9">
   <script src="assets/content/scripts/new-site.js?v=midnight-first-1" defer></script>
   <script src="assets/content/scripts/presence.js?v=5f120225b7" defer></script>
+  <link rel="stylesheet" href="assets/content/stylesheets/showcase.css?v=7">
+  <script src="assets/content/scripts/showcase.js?v=5" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -57,6 +59,40 @@
       </div>
     </section>
 
+    <section class="showcase shell" id="showcase" aria-labelledby="showcase-title">
+      <div class="section-heading showcase-heading"><div><h2 id="showcase-title">Sigma 5 Jello Script</h2><p class="showcase-credit">My custom script for Rise 7.</p></div></div>
+      <div class="showcase-panel">
+        <div class="showcase-screen">
+          <video id="showcase-video" muted playsinline preload="none" aria-label="Interface showcase"></video>
+          <div class="showcase-message" id="showcase-message" hidden role="status"></div>
+          <div class="showcase-fullscreen-controls"><button class="showcase-toggle" id="showcase-fullscreen-pause" type="button" aria-label="Pause showcase">Pause</button><input class="showcase-seek" id="showcase-fullscreen-seek" type="range" min="0" max="1000" value="0" aria-label="Seek video" disabled><span class="showcase-timing" id="showcase-fullscreen-time">0:00 / 0:00</span><button class="showcase-toggle" id="showcase-exit-fullscreen" type="button" aria-label="Exit fullscreen">Exit fullscreen</button></div>
+        </div>
+        <div class="showcase-sidebar">
+          <div class="showcase-now">
+            <p class="showcase-kicker">NOW SHOWING</p>
+            <h3 id="showcase-current">Interface</h3>
+            <p id="showcase-description">A closer look at the interface.</p>
+          </div>
+          <div class="showcase-tracks" role="group" aria-label="Select a showcase video">
+            <button class="showcase-track" type="button" data-showcase-index="0" aria-pressed="true">
+              <span class="showcase-track-number">01</span><span>Interface<span class="showcase-track-sub">UI showcase</span></span><span class="showcase-track-arrow" aria-hidden="true">&#9654;</span>
+            </button>
+            <button class="showcase-track" type="button" data-showcase-index="1" aria-pressed="false">
+              <span class="showcase-track-number">02</span><span>SkyWars<span class="showcase-track-sub">Gameplay showcase</span></span><span class="showcase-track-arrow" aria-hidden="true">&#9654;</span>
+            </button>
+          </div>
+          <div class="showcase-controls">
+            <button class="showcase-toggle" id="showcase-toggle" type="button" aria-label="Pause showcase">Pause</button>
+            <button class="showcase-toggle" id="showcase-fullscreen" type="button" aria-label="Enter fullscreen">Fullscreen</button>
+            <span id="showcase-counter" aria-hidden="true">01 / 02</span>
+            <div class="showcase-seek-row"><input class="showcase-seek" id="showcase-progress" type="range" min="0" max="1000" value="0" aria-label="Seek video" disabled><span class="showcase-timing" id="showcase-time">0:00 / 0:00</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase-download-row"><a class="button button-primary showcase-download" href="configs.html?client=rise-7#client-detail">Download script <span aria-hidden="true">&#8599;</span></a></div>
+      <noscript><p>Enable JavaScript to play the showcase videos.</p></noscript>
+    </section>
+
     <section class="section shell" id="explore" aria-labelledby="explore-title">
       <div class="section-heading"><div><h2 id="explore-title">Pick a direction<span class="accent">.</span></h2></div></div>
       <div class="feature-grid">
@@ -85,7 +121,7 @@
     </section>
     <section class="section shell" id="journal" aria-labelledby="journal-title">
       <div class="section-heading"><div><h2 id="journal-title">Recent notes<span class="accent">.</span></h2></div></div>
-      <a class="journal-card" href="article/2025-01-03_PLACEHOLDER.html"><div class="journal-image"><img src="assets/content/images/sigma-journal.png" alt="Green frog face on a blue background" width="160" height="160" loading="lazy" style="object-fit:contain;image-rendering:pixelated;background:var(--surface2)"></div><div class="journal-copy"><p class="eyebrow">ARCHIVE NOTE <span> / </span> MAY 18, 2019</p><h3>How the Sigma Client Changed This Community</h3><p>From Sigma 4.11 to Jello Client.</p><span class="card-link">Read entry <span aria-hidden="true">↗</span></span></div><span class="journal-arrow" aria-hidden="true">↗</span></a>
+      <a class="journal-card" href="article/2025-01-03_PLACEHOLDER.html"><div class="journal-image"><img src="assets/content/images/sigma-journal.png" alt="Green frog face on a blue background" width="160" height="160" loading="lazy" style="object-fit:contain;image-rendering:pixelated;background:var(--surface2)"></div><div class="journal-copy"><p class="eyebrow">ARCHIVE NOTE <span> / </span> MAY 18, 2019</p><h3>Is Death the Ultimate Gift from God?</h3><p>larp</p><span class="card-link">Read entry <span aria-hidden="true">↗</span></span></div><span class="journal-arrow" aria-hidden="true">↗</span></a>
       <blockquote class="journal-quote"><p><em>“Reality is so cruel that I’m sure lies are a form of kindness.”</em></p><cite>— Hikigaya Hachiman</cite></blockquote>
     </section>
 

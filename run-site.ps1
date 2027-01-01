@@ -71,11 +71,64 @@ try {
             $context.Response.ContentType = $types[$extension]
         }
 
-        $bytes = [IO.File]::ReadAllBytes($filePath)
-        $context.Response.ContentLength64 = $bytes.Length
-        $context.Response.StatusCode = 200
-        $context.Response.OutputStream.Write($bytes, 0, $bytes.Length)
-        $context.Response.Close()
+        $file = $null
+        try {
+            $file = [IO.File]::OpenRead($filePath)
+            $length = $file.Length
+            $start = [long]0
+            $end = $length - 1
+            $context.Response.AddHeader('Accept-Ranges', 'bytes')
+            $context.Response.StatusCode = 200
+            $range = $context.Request.Headers['Range']
+            if ($range) {
+                $valid = $false
+                if ($length -gt 0 -and $range -match '^bytes=(\d*)-(\d*)$') {
+                    $first = $Matches[1]
+                    $last = $Matches[2]
+                    $number = [long]0
+                    $lastNumber = [long]0
+                    if ($first -eq '' -and [long]::TryParse($last, [ref]$lastNumber) -and $lastNumber -gt 0) {
+                        $start = [Math]::Max([long]0, $length - $lastNumber)
+                        $valid = $true
+                    } elseif ([long]::TryParse($first, [ref]$number) -and $number -lt $length) {
+                        $start = $number
+                        if ($last -eq '') {
+                            $valid = $true
+                        } elseif ([long]::TryParse($last, [ref]$lastNumber) -and $lastNumber -ge $start) {
+                            $end = [Math]::Min($end, $lastNumber)
+                            $valid = $true
+                        }
+                    }
+                }
+                if (-not $valid) {
+                    $context.Response.StatusCode = 416
+                    $context.Response.AddHeader('Content-Range', "bytes */$length")
+                    $context.Response.ContentLength64 = 0
+                    continue
+                }
+                $context.Response.StatusCode = 206
+                $context.Response.AddHeader('Content-Range', "bytes $start-$end/$length")
+            }
+            $remaining = $end - $start + 1
+            $context.Response.ContentLength64 = $remaining
+            if ($context.Request.HttpMethod -ne 'HEAD') {
+                $file.Position = $start
+                $buffer = New-Object byte[] 65536
+                while ($remaining -gt 0) {
+                    $count = $file.Read($buffer, 0, [int][Math]::Min($remaining, $buffer.Length))
+                    if ($count -eq 0) { break }
+                    $context.Response.OutputStream.Write($buffer, 0, $count)
+                    $remaining -= $count
+                }
+            }
+        } catch [System.IO.IOException] {
+            # A browser can cancel a video request while switching or seeking.
+        } catch [System.Net.HttpListenerException] {
+            # A disconnected client must not stop the local preview server.
+        } finally {
+            if ($null -ne $file) { $file.Dispose() }
+            $context.Response.Close()
+        }
     }
 } finally {
     $listener.Stop()
